@@ -1,5 +1,5 @@
 {
- "version": 4,
+ "version": 6,
  "updated": "2026-12-20",
  "sections": [
   {
@@ -243,6 +243,46 @@
      "group": "الإمارات"
     },
     {
+     "id": "ch-ajman-tv",
+     "title": "Ajman TV",
+     "subtitle": "الإمارات · عامة",
+     "poster": "",
+     "description": "Ajman TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://cdn1.logichost.in/ajmantv/live/playlist.m3u8",
+     "live": true,
+     "group": "الإمارات"
+    },
+    {
+     "id": "ch-al-arabiya-business",
+     "title": "Al Arabiya Business",
+     "subtitle": "الإمارات · اقتصادية",
+     "poster": "",
+     "description": "Al Arabiya Business — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://live.alarabiya.net/alarabiapublish/aswaaq.smil/playlist.m3u8",
+     "live": true,
+     "group": "الإمارات"
+    },
+    {
+     "id": "ch-al-arabiya-programs",
+     "title": "Al Arabiya Programs",
+     "subtitle": "الإمارات · وثائقية",
+     "poster": "",
+     "description": "Al Arabiya Programs — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://live.alarabiya.net/alarabiapublish/aaprograms.smil/playlist.m3u8",
+     "live": true,
+     "group": "الإمارات"
+    },
+    {
+     "id": "ch-sky-news-arabia-vertical",
+     "title": "Sky News Arabia Vertical",
+     "subtitle": "الإمارات · إخبارية",
+     "poster": "",
+     "description": "Sky News Arabia Vertical — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://live-stream.skynewsarabia.com/c-vertical-channel/vertical-stream/index.m3u8",
+     "live": true,
+     "group": "الإمارات"
+    },
+    {
      "id": "ch-al-ekhbariya",
      "title": "الإخبارية السعودية",
      "subtitle": "السعودية · إخبارية",
@@ -263,24 +303,254 @@
      "group": "السعودية"
     },
     {
-     "id": "ch-dw-arabic",
-     "title": "DW عربية",
-     "subtitle": "ألمانيا · إخبارية",
+     "id": "ch-316-channel",
+     "title": "3.16 Channel",
+     "subtitle": "السعودية · عامة",
      "poster": "",
-     "description": "DW Arabic — بث مباشر رسمي مجاني.",
-     "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
+     "description": "3.16 Channel — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://316hls.wns.live/hls/stream.m3u8",
      "live": true,
-     "group": "ألمانيا"
+     "group": "السعودية"
     },
     {
-     "id": "ch-dw-english",
-     "title": "DW English",
-     "subtitle": "ألمانيا · إخبارية",
+     "id": "ch-asharq-news",
+     "title": "Asharq News",
+     "subtitle": "السعودية · اقتصادية",
      "poster": "",
-     "description": "DW English — بث مباشر رسمي مجاني.",
-     "url": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8",
+     "description": "Asharq News — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://live-news.asharq.com/asharq.m3u8",
      "live": true,
-     "group": "ألمانيا"
+     "group": "السعودية"
+    },
+    {
+     "id": "ch-afarin-tv",
+     "title": "Afarin TV",
+     "subtitle": "العراق · أطفال",
+     "poster": "",
+     "description": "Afarin TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8",
+     "live": true,
+     "group": "العراق"
+    },
+    {
+     "id": "ch-alabbassia-tv",
+     "title": "Alabbassia TV",
+     "subtitle": "العراق · دينية",
+     "poster": "",
+     "description": "Alabbassia TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://stream.alabbassia.com/live/alabbassia/index.m3u8",
+     "live": true,
+     "group": "العراق"
+    },
+    {
+     "id": "ch-alawla-tv",
+     "title": "Alawla TV",
+     "subtitle": "العراق · عامة",
+     "poster": "",
+     "description": "Alawla TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://live.alawla.tv/hls/stream.m3u8",
+     "live": true,
+     "group": "العراق"
+    },
+    {
+     "id": "ch-beitolabbas-tv-channel",
+     "title": "BeitolAbbas TV Channel",
+     "subtitle": "العراق · دينية",
+     "poster": "",
+     "description": "BeitolAbbas TV Channel — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://live.beitolabbas.tv/live/beitolabbastv.m3u8",
+     "live": true,
+     "group": "العراق"
+    },
+    {
+     "id": "ch-ishtar-tv",
+     "title": "Ishtar TV",
+     "subtitle": "العراق · ثقافة",
+     "poster": "",
+     "description": "Ishtar TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://stream.ishtartv.com/live/iShtarHD/playlist.m3u8",
+     "live": true,
+     "group": "العراق"
+    },
+    {
+     "id": "ch-mahdawiountv",
+     "title": "MahdawiounTV",
+     "subtitle": "العراق · دينية",
+     "poster": "",
+     "description": "MahdawiounTV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://live.mahdawioun.tv/stream/mahdawioun/playlist.m3u8",
+     "live": true,
+     "group": "العراق"
+    },
+    {
+     "id": "ch-marjaeyat-tv-arabic",
+     "title": "Marjaeyat TV Arabic",
+     "subtitle": "العراق · دينية",
+     "poster": "",
+     "description": "Marjaeyat TV Arabic — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://livefa.marjaeyattv.com/mtv_ar/playlist.m3u8",
+     "live": true,
+     "group": "العراق"
+    },
+    {
+     "id": "ch-marjaeyat-tv-english",
+     "title": "Marjaeyat TV English",
+     "subtitle": "العراق · دينية",
+     "poster": "",
+     "description": "Marjaeyat TV English — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://livefa.marjaeyattv.com/mtv_en/playlist.m3u8",
+     "live": true,
+     "group": "العراق"
+    },
+    {
+     "id": "ch-samarra-tv",
+     "title": "Samarra TV",
+     "subtitle": "العراق · عامة",
+     "poster": "",
+     "description": "Samarra TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8",
+     "live": true,
+     "group": "العراق"
+    },
+    {
+     "id": "ch-shams-tv",
+     "title": "Shams TV",
+     "subtitle": "العراق · إخبارية",
+     "poster": "",
+     "description": "Shams TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://stream.shams.tv/hls/stream.m3u8",
+     "live": true,
+     "group": "العراق"
+    },
+    {
+     "id": "ch-nour-al-koddass",
+     "title": "Nour Al Koddass",
+     "subtitle": "لبنان · دينية",
+     "poster": "",
+     "description": "Nour Al Koddass — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://svs.itworkscdn.net/nour1satlive/livestream/playlist.m3u8",
+     "live": true,
+     "group": "لبنان"
+    },
+    {
+     "id": "ch-noursat",
+     "title": "Noursat",
+     "subtitle": "لبنان · دينية",
+     "poster": "",
+     "description": "Noursat — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8",
+     "live": true,
+     "group": "لبنان"
+    },
+    {
+     "id": "ch-noursat-english",
+     "title": "Noursat English",
+     "subtitle": "لبنان · دينية",
+     "poster": "",
+     "description": "Noursat English — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8",
+     "live": true,
+     "group": "لبنان"
+    },
+    {
+     "id": "ch-onefm",
+     "title": "OneFM",
+     "subtitle": "لبنان · موسيقى",
+     "poster": "",
+     "description": "OneFM — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://hms.pfs.gdn/v1/broadcast/onefm/playlist.m3u8",
+     "live": true,
+     "group": "لبنان"
+    },
+    {
+     "id": "ch-one-tv",
+     "title": "One TV",
+     "subtitle": "لبنان · موسيقى",
+     "poster": "",
+     "description": "One TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://hms.pfs.gdn/v1/broadcast/one/playlist.m3u8",
+     "live": true,
+     "group": "لبنان"
+    },
+    {
+     "id": "ch-palestine-al-yawm",
+     "title": "Palestine Al Yawm",
+     "subtitle": "لبنان · إخبارية",
+     "poster": "",
+     "description": "Palestine Al Yawm — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://live.paltodaytv.com/paltv/live/playlist_sfm4s.m3u8",
+     "live": true,
+     "group": "لبنان"
+    },
+    {
+     "id": "ch-prime",
+     "title": "Prime",
+     "subtitle": "سوريا · عامة",
+     "poster": "",
+     "description": "Prime — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://cdn.bestream.io/prime/prime.m3u8",
+     "live": true,
+     "group": "سوريا"
+    },
+    {
+     "id": "ch-alzarga-tv",
+     "title": "Alzarga TV",
+     "subtitle": "السودان · إخبارية",
+     "poster": "",
+     "description": "Alzarga TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://dark-shape-0af9.maburahma21.workers.dev/live/8181.m3u8",
+     "live": true,
+     "group": "السودان"
+    },
+    {
+     "id": "ch-dabanga-tv",
+     "title": "Dabanga TV",
+     "subtitle": "السودان · إخبارية",
+     "poster": "",
+     "description": "Dabanga TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://hls.dabangasudan.org/hls/stream.m3u8",
+     "live": true,
+     "group": "السودان"
+    },
+    {
+     "id": "ch-al-masar-tv",
+     "title": "Al Masar TV",
+     "subtitle": "ليبيا · إخبارية",
+     "poster": "",
+     "description": "Al Masar TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://starmenajo.com/hls/almasar/index.m3u8",
+     "live": true,
+     "group": "ليبيا"
+    },
+    {
+     "id": "ch-elyssa-tv",
+     "title": "Elyssa TV",
+     "subtitle": "تونس · إخبارية",
+     "poster": "",
+     "description": "Elyssa TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://tv.elyssatv.com/live/master.m3u8",
+     "live": true,
+     "group": "تونس"
+    },
+    {
+     "id": "ch-mosaique-fm",
+     "title": "Mosaique FM",
+     "subtitle": "تونس · موسيقى",
+     "poster": "",
+     "description": "Mosaique FM — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://webcam.mosaiquefm.net/mosatv/_definst_/studio/playlist.m3u8?DVR",
+     "live": true,
+     "group": "تونس"
+    },
+    {
+     "id": "ch-sahara-24",
+     "title": "Sahara 24",
+     "subtitle": "موريتانيا · إخبارية",
+     "poster": "",
+     "description": "Sahara 24 — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://live.saharamedias.net:3317/live/shara24live.m3u8",
+     "live": true,
+     "group": "موريتانيا"
     },
     {
      "id": "ch-trt-arabi",
@@ -343,6 +613,126 @@
      "group": "تركيا"
     },
     {
+     "id": "ch-24-tv",
+     "title": "24 TV",
+     "subtitle": "تركيا · إخبارية",
+     "poster": "",
+     "description": "24 TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
+     "live": true,
+     "group": "تركيا"
+    },
+    {
+     "id": "ch-dw-arabic",
+     "title": "DW عربية",
+     "subtitle": "ألمانيا · إخبارية",
+     "poster": "",
+     "description": "DW Arabic — بث مباشر رسمي مجاني.",
+     "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
+     "live": true,
+     "group": "ألمانيا"
+    },
+    {
+     "id": "ch-dw-english",
+     "title": "DW English",
+     "subtitle": "ألمانيا · إخبارية",
+     "poster": "",
+     "description": "DW English — بث مباشر رسمي مجاني.",
+     "url": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8",
+     "live": true,
+     "group": "ألمانيا"
+    },
+    {
+     "id": "ch-bfm-business",
+     "title": "BFM Business",
+     "subtitle": "فرنسا · اقتصادية",
+     "poster": "",
+     "description": "BFM Business — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://live-cdn-stream-euw1.bfmb.bct.nextradiotv.com/master.m3u8",
+     "live": true,
+     "group": "فرنسا"
+    },
+    {
+     "id": "ch-bfm-tv",
+     "title": "BFM TV",
+     "subtitle": "فرنسا · إخبارية",
+     "poster": "",
+     "description": "BFM TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://live-cdn-stream-euw1.bfmtv.bct.nextradiotv.com/master.m3u8",
+     "live": true,
+     "group": "فرنسا"
+    },
+    {
+     "id": "ch-atlantico-television",
+     "title": "Atlantico Television",
+     "subtitle": "إسبانيا · إخبارية",
+     "poster": "",
+     "description": "Atlantico Television — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://live.atlanticotelevision.com/hls/hi/index.m3u8",
+     "live": true,
+     "group": "إسبانيا"
+    },
+    {
+     "id": "ch-bloomberg-tv",
+     "title": "بلومبرغ",
+     "subtitle": "أمريكا · اقتصادية",
+     "poster": "",
+     "description": "Bloomberg TV — بث مباشر رسمي مجاني.",
+     "url": "https://bloomberg.com/media-manifest/streams/us.m3u8",
+     "live": true,
+     "group": "أمريكا"
+    },
+    {
+     "id": "ch-amu-tv",
+     "title": "Amu TV",
+     "subtitle": "أمريكا · إخبارية",
+     "poster": "",
+     "description": "Amu TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://jmc-live.ercdn.net/amutv/amutv.m3u8",
+     "live": true,
+     "group": "أمريكا"
+    },
+    {
+     "id": "ch-bnn-news-&-information",
+     "title": "BNN News & Information",
+     "subtitle": "أمريكا · إخبارية",
+     "poster": "",
+     "description": "BNN News & Information — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://reflect-cablecast-bnn.cablecast.tv/live-9/live/stream-1/live.m3u8",
+     "live": true,
+     "group": "أمريكا"
+    },
+    {
+     "id": "ch-cbs-news-detroit",
+     "title": "CBS News Detroit",
+     "subtitle": "أمريكا · إخبارية",
+     "poster": "",
+     "description": "CBS News Detroit — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://detro3a34841.airspace-cdn.cbsivideo.com/live/manifest.m3u8",
+     "live": true,
+     "group": "أمريكا"
+    },
+    {
+     "id": "ch-channel-y",
+     "title": "Channel Y",
+     "subtitle": "كندا · إخبارية",
+     "poster": "",
+     "description": "Channel Y — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://cdn.live247stream.com/channely/tv/playlist.m3u8",
+     "live": true,
+     "group": "كندا"
+    },
+    {
+     "id": "ch-akd-calcutta-news",
+     "title": "AKD Calcutta News",
+     "subtitle": "الهند · إخبارية",
+     "poster": "",
+     "description": "AKD Calcutta News — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://akdnetwork.com/cnnews/index.m3u8",
+     "live": true,
+     "group": "الهند"
+    },
+    {
      "id": "ch-arirang-tv",
      "title": "أريرانغ",
      "subtitle": "كوريا الجنوبية · عامة",
@@ -361,16 +751,6 @@
      "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8",
      "live": true,
      "group": "سنغافورة"
-    },
-    {
-     "id": "ch-bloomberg-tv",
-     "title": "بلومبرغ",
-     "subtitle": "أمريكا · اقتصادية",
-     "poster": "",
-     "description": "Bloomberg TV — بث مباشر رسمي مجاني.",
-     "url": "https://bloomberg.com/media-manifest/streams/us.m3u8",
-     "live": true,
-     "group": "أمريكا"
     }
    ]
   }
