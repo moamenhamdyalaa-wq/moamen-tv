@@ -1,5 +1,5 @@
 {
- "version": 10,
+ "version": 11,
  "updated": "2026-12-20",
  "sections": [
   {
@@ -1061,6 +1061,56 @@
      "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8",
      "live": true,
      "group": "سنغافورة"
+    },
+    {
+     "id": "ch-golf-channel",
+     "title": "Golf Channel",
+     "subtitle": "أمريكا · رياضة",
+     "poster": "",
+     "description": "Golf Channel — بث مباشر رسمي مجاني.",
+     "url": "https://golfchannel.mt-sf.asset.viewlift.com/v1/master/dfe581e0a446a1e548014078b2d81b62b917979d/golfchannel-vod-sf-external-d2/693/504/golf/hls/cmp_45752c2830d048df8f267d3217e4e8a8/Round_1_clipped_secondary_PNC_font1.m3u8?ads.prof=VIEWLIFT_PROF&amp;ads.csid=VIEWLIFT_CSID&amp;ads.caid=VIEWLIFT_EXTERNAL_AD_ID&amp;ads.vdur=VIEWLIFT_DURATION&amp;ads.afid=VIEWLIFT_AFID&amp;ads.sfid=VIEWLIFT_SFID&amp;ads._fw_vcid2=VIEWLIFT_USER&amp;ads._fw_gdpr=VIEWLIFT_GDPR&amp;ads._fw_gdpr_consent=VIEWLIFT_GDPR_CONSENT&amp;ads._fw_us_privacy=VIEWLIFT_US_PRIVACY&amp;ads.gpp=VIEWLIFT_GPP&amp;ads.gpp_sid=VIEWLIFT_GPP_SID&amp;ads._fw_atts=VIEWLIFT_ATT_CONSENT&amp;ads._fw_is_lat=VIEWLIFT_LAT&amp;ads._fw_did=VIEWLIFT_DEVICE_ID&amp;ads._fw_ae=VIEWLIFT_TVE_PROVIDER&amp;ads._fw_nielsen_app_id=VIEWLIFT_NIELSEN_APP_ID&amp;ads._fw_app_bundle=VIEWLIFT_APP_BUNDLE&amp;ads._fw_app_store_url=VIEWLIFT_APP_STORE_URL&amp;ads._fw_player_width=VIEWLIFT_WIDTH&amp;ads._fw_player_height=VIEWLIFT_HEIGHT",
+     "live": true,
+     "group": "رياضة"
+    },
+    {
+     "id": "ch-htspor-tv",
+     "title": "HTSpor TV",
+     "subtitle": "تركيا · رياضة",
+     "poster": "",
+     "description": "HTSpor TV — بث مباشر رسمي مجاني.",
+     "url": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web",
+     "live": true,
+     "group": "رياضة"
+    },
+    {
+     "id": "ch-inter-tv",
+     "title": "Inter TV",
+     "subtitle": "إيطاليا · رياضة",
+     "poster": "",
+     "description": "Inter TV — بث مباشر رسمي مجاني.",
+     "url": "https://intermilan.vod.streamamg.com/ism-manifests-production/8e117f1e-d625-11ee-8fb8-06c9edc0b1f9/205eabe5-a326-40af-87f6-32df3fd7dace.ism/master.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTc3NTY3NzQsImN1c3RvbWVySWQiOiIxYWEzMGI2NS1lNzVjLTQyYzYtYTY3Ni1hOWQ5ZTE3YWExNzkiLCJpYXQiOjE3OTc3NTY3MTR9.xCvnMw8QWrCrqPIK-2tB1r9E0Snm8udADUhwrP-hDy8",
+     "live": true,
+     "group": "رياضة"
+    },
+    {
+     "id": "ch-lazio-style-channel",
+     "title": "Lazio Style Channel",
+     "subtitle": "إيطاليا · رياضة",
+     "poster": "",
+     "description": "Lazio Style Channel — بث مباشر رسمي مجاني.",
+     "url": "https://livesg.sslazio.hiway.media/restreamer/sslazio_client/gpu-a-c1-1/restreamer/outgest/41fb6e36-605c-49ea-89e3-ad59fd6110f7/manifest.m3u8",
+     "live": true,
+     "group": "رياضة"
+    },
+    {
+     "id": "ch-more-than-sports-tv",
+     "title": "More Than Sports TV",
+     "subtitle": "ألمانيا · رياضة",
+     "poster": "",
+     "description": "More Than Sports TV — بث مباشر رسمي مجاني.",
+     "url": "https://stream.morethansports.tv:25788/mtstvstream.m3u8",
+     "live": true,
+     "group": "رياضة"
     }
    ]
   }
