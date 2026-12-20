@@ -48,6 +48,7 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
     private ImageButton updateClose;
 
     private boolean showingMyLinks = false;
+    private boolean showingStories = false;
     private final List<Catalog.Item> visible = new ArrayList<>();
     private ItemAdapter adapter;
     private int selectedTab = 0;
@@ -160,6 +161,7 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
         for (Catalog.Section section : Catalog.sections) {
             tabs.addTab(tabs.newTab().setText(section.title));
         }
+        tabs.addTab(tabs.newTab().setText(R.string.tab_stories));
         tabs.addTab(tabs.newTab().setText(R.string.tab_my_links));
         if (selectedTab >= tabs.getTabCount()) {
             selectedTab = 0;
@@ -184,7 +186,15 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
 
     private void showSection(int index) {
         visible.clear();
-        showingMyLinks = index >= Catalog.sections.size();
+        int storyTab = Catalog.sections.size();
+        int linksTab = Catalog.sections.size() + 1;
+        showingStories = index == storyTab;
+        showingMyLinks = index == linksTab;
+        if (showingStories) {
+            addButton.setVisibility(View.GONE);
+            loadStories();
+            return;
+        }
         addButton.setVisibility(showingMyLinks ? View.VISIBLE : View.GONE);
         if (showingMyLinks) {
             visible.addAll(MyLinks.load(this));
@@ -217,6 +227,36 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
                 }
                 visible.add(item);
             }
+        }
+        adapter.notifyDataSetChanged();
+        grid.scrollToPosition(0);
+    }
+
+    private void loadStories() {
+        if (!Stories.stories.isEmpty()) {
+            renderStories();
+            return;
+        }
+        loading.setVisibility(View.VISIBLE);
+        new Thread(() -> {
+            Stories.load();
+            runOnUiThread(() -> {
+                loading.setVisibility(View.GONE);
+                renderStories();
+            });
+        }).start();
+    }
+
+    private void renderStories() {
+        visible.clear();
+        for (Stories.Story story : Stories.stories) {
+            Catalog.Item item = new Catalog.Item();
+            item.id = story.videoId;
+            item.title = story.title;
+            item.subtitle = getString(R.string.stories_audio_note);
+            item.poster = story.thumbnail;
+            item.web = true;
+            visible.add(item);
         }
         adapter.notifyDataSetChanged();
         grid.scrollToPosition(0);
@@ -385,6 +425,13 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
         }
         String url = item.url;
         if (url == null || url.isEmpty()) {
+            return;
+        }
+        if (showingStories) {
+            Intent youtube = new Intent(this, YouTubeActivity.class);
+            youtube.putExtra("video_id", item.id);
+            youtube.putExtra("title", item.title);
+            startActivity(youtube);
             return;
         }
         boolean openInBrowser = item.web || (showingMyLinks && !MyLinks.isMedia(url));
