@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Moamen TV</string>
+    <string name="badge_live">مباشر</string>
+    <string name="badge_series">مسلسل</string>
+    <string name="error_catalog">مش قادر أجيب المحتوى. اسحب لتحت وحاول تاني.</string>
+</resources>

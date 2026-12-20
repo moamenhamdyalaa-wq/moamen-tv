@@ -1,0 +1,86 @@
+package com.moamen.tv;
+
+import android.view.LayoutInflater;
+import android.view.View;
+import android.view.ViewGroup;
+import android.widget.ImageView;
+import android.widget.TextView;
+
+import androidx.annotation.NonNull;
+import androidx.recyclerview.widget.RecyclerView;
+
+import com.bumptech.glide.Glide;
+import com.bumptech.glide.load.resource.drawable.DrawableTransitionOptions;
+
+import java.util.List;
+
+public class ItemAdapter extends RecyclerView.Adapter<ItemAdapter.Holder> {
+
+    public interface Listener {
+        void onItemClicked(Catalog.Item item);
+    }
+
+    private final List<Catalog.Item> items;
+    private final Listener listener;
+
+    public ItemAdapter(List<Catalog.Item> items, Listener listener) {
+        this.items = items;
+        this.listener = listener;
+    }
+
+    @NonNull
+    @Override
+    public Holder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
+        View view = LayoutInflater.from(parent.getContext())
+                .inflate(R.layout.item_card, parent, false);
+        return new Holder(view);
+    }
+
+    @Override
+    public void onBindViewHolder(@NonNull Holder holder, int position) {
+        Catalog.Item item = items.get(position);
+        holder.title.setText(item.title);
+        if (item.live) {
+            holder.badge.setVisibility(View.VISIBLE);
+            holder.badge.setText(R.string.badge_live);
+        } else if (item.isSeries()) {
+            holder.badge.setVisibility(View.VISIBLE);
+            holder.badge.setText(R.string.badge_series);
+        } else {
+            holder.badge.setVisibility(View.GONE);
+        }
+        holder.subtitle.setText(item.subtitle == null ? "" : item.subtitle);
+        if (item.poster != null && !item.poster.isEmpty()) {
+            Glide.with(holder.poster.getContext())
+                    .load(item.poster)
+                    .transition(DrawableTransitionOptions.withCrossFade())
+                    .placeholder(R.drawable.poster_placeholder)
+                    .error(R.drawable.poster_placeholder)
+                    .centerCrop()
+                    .into(holder.poster);
+        } else {
+            holder.poster.setImageResource(R.drawable.poster_placeholder);
+        }
+        holder.itemView.setOnClickListener(v -> listener.onItemClicked(item));
+    }
+
+    @Override
+    public int getItemCount() {
+        return items.size();
+    }
+
+    static class Holder extends RecyclerView.ViewHolder {
+        final ImageView poster;
+        final TextView title;
+        final TextView subtitle;
+        final TextView badge;
+
+        Holder(@NonNull View itemView) {
+            super(itemView);
+            poster = itemView.findViewById(R.id.poster);
+            title = itemView.findViewById(R.id.title);
+            subtitle = itemView.findViewById(R.id.subtitle);
+            badge = itemView.findViewById(R.id.badge);
+        }
+    }
+}
