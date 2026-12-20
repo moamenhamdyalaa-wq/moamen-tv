@@ -62,3 +62,13 @@ xml = dump()
 live = find(xml, contains="قنوات مباشرة")
 tap(live, wait=10)
 shot("03-live.png")
+
+xml = dump()
+mine = find(xml, contains="روابطي")
+tap(mine, wait=6)
+shot("04-my-links.png")
+
+xml = dump()
+card = find(xml, cls="android.widget.ImageView", index=0)
+tap(card if card else (800, 500), wait=16)
+shot("05-my-link-web.png")

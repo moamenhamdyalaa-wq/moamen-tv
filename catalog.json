@@ -10,7 +10,7 @@
           "id": "nosferatu",
           "title": "نوسفيراتو",
           "subtitle": "١٩٢٢ · رعب صامت",
-          "poster": "https://archive.org/services/img/nosferatu-1922",
+          "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/90/Nosferatu_poster_%28Albin_Grau%2C_1922%29_1.jpg/330px-Nosferatu_poster_%28Albin_Grau%2C_1922%29_1.jpg",
           "description": "فيلم الرعب الصامت الكلاسيكي للمخرج فريدريش فيلهلم مورنو، ملكية عامة.",
           "url": "https://archive.org/download/nosferatu-1922/Nosferatu%20(1922).mp4"
         },
@@ -18,7 +18,7 @@
           "id": "the-general",
           "title": "الجنرال",
           "subtitle": "١٩٢٦ · كوميديا صامتة",
-          "poster": "https://archive.org/services/img/TheGeneral",
+          "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_General_%281926%29_-_Movie_Poster_2.png/330px-The_General_%281926%29_-_Movie_Poster_2.png",
           "description": "باستر كيتون في واحد من أعظم أفلام الكوميديا الصامتة، ملكية عامة.",
           "url": "https://archive.org/download/TheGeneral/The_General_512kb.mp4"
         },
@@ -26,7 +26,7 @@
           "id": "his-girl-friday",
           "title": "His Girl Friday",
           "subtitle": "١٩٤٠ · كوميديا",
-          "poster": "https://archive.org/services/img/HisGirlFriday",
+          "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/His_Girl_Friday_%281940_poster%29_crop.jpg/330px-His_Girl_Friday_%281940_poster%29_crop.jpg",
           "description": "كوميديا صحفية كلاسيكية بطولة كاري غرانت وروزاليند راسل، ملكية عامة.",
           "url": "https://archive.org/download/HisGirlFriday/MoviePowderPresentsHisGirlFriday.mp4"
         }
@@ -40,7 +40,7 @@
           "id": "sintel",
           "title": "Sintel",
           "subtitle": "٢٠١٠ · أنيميشن",
-          "poster": "https://archive.org/services/img/Sintel",
+          "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/330px-Sintel_poster.jpg",
           "description": "فيلم أنيميشن قصير من Blender Foundation، مرخّص Creative Commons.",
           "url": "https://archive.org/download/Sintel/sintel-2048-stereo.mp4"
         },
@@ -48,7 +48,7 @@
           "id": "elephants-dream",
           "title": "Elephants Dream",
           "subtitle": "٢٠٠٦ · أنيميشن",
-          "poster": "https://archive.org/services/img/ElephantsDream",
+          "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/ElephantsDreamPoster.jpg/330px-ElephantsDreamPoster.jpg",
           "description": "أول فيلم مفتوح المصدر من Blender، مرخّص Creative Commons.",
           "url": "https://archive.org/download/ElephantsDream/ed_hd.mp4"
         }
@@ -62,7 +62,7 @@
           "id": "aljazeera",
           "title": "الجزيرة",
           "subtitle": "بث مباشر",
-          "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Al_Jazeera_English_logo.svg/320px-Al_Jazeera_English_logo.svg.png",
+          "poster": "",
           "description": "البث المباشر الرسمي لقناة الجزيرة.",
           "url": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8",
           "live": true
@@ -71,7 +71,7 @@
           "id": "dw-arabic",
           "title": "DW عربية",
           "subtitle": "بث مباشر",
-          "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Deutsche_Welle_symbol_2012.svg/320px-Deutsche_Welle_symbol_2012.svg.png",
+          "poster": "",
           "description": "البث المباشر الرسمي لقناة DW عربية.",
           "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
           "live": true
@@ -80,7 +80,7 @@
           "id": "france24-ar",
           "title": "فرانس ٢٤ عربية",
           "subtitle": "بث مباشر",
-          "poster": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/France24_logo.svg/320px-France24_logo.svg.png",
+          "poster": "",
           "description": "البث المباشر الرسمي لقناة فرانس ٢٤ بالعربية.",
           "url": "https://static.france24.com/live/F24_AR_HI_HLS/live_web.m3u8",
           "live": true

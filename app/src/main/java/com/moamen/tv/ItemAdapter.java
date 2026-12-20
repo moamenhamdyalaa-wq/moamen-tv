@@ -53,6 +53,7 @@ public class ItemAdapter extends RecyclerView.Adapter<ItemAdapter.Holder> {
         }
         holder.subtitle.setText(item.subtitle == null ? "" : item.subtitle);
         if (item.poster != null && !item.poster.isEmpty()) {
+            holder.poster.setBackground(null);
             Glide.with(holder.poster.getContext())
                     .load(item.poster)
                     .transition(DrawableTransitionOptions.withCrossFade())
@@ -60,7 +61,11 @@ public class ItemAdapter extends RecyclerView.Adapter<ItemAdapter.Holder> {
                     .error(R.drawable.poster_placeholder)
                     .centerCrop()
                     .into(holder.poster);
+        } else if (item.live) {
+            holder.poster.setBackgroundResource(R.drawable.live_bg);
+            holder.poster.setImageDrawable(null);
         } else {
+            holder.poster.setBackground(null);
             holder.poster.setImageResource(R.drawable.poster_placeholder);
         }
         holder.itemView.setOnClickListener(v -> listener.onItemClicked(item));
