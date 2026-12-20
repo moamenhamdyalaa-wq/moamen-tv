@@ -2,16 +2,22 @@ package com.moamen.tv;
 
 import android.content.Intent;
 import android.os.Bundle;
+import android.text.InputType;
+import android.widget.EditText;
+import android.widget.LinearLayout;
+import android.widget.Toast;
 import android.view.View;
 import android.widget.ProgressBar;
 import android.widget.TextView;
 
+import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
 
 import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import com.google.android.material.tabs.TabLayout;
 
 import java.util.ArrayList;
@@ -24,6 +30,8 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
     private ProgressBar loading;
     private TextView error;
     private SwipeRefreshLayout refresh;
+    private FloatingActionButton addButton;
+    private boolean showingMyLinks = false;
     private final List<Catalog.Item> visible = new ArrayList<>();
     private ItemAdapter adapter;
     private int selectedTab = 0;
@@ -41,6 +49,8 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
         loading = findViewById(R.id.loading);
         error = findViewById(R.id.error);
         refresh = findViewById(R.id.refresh);
+        addButton = findViewById(R.id.add_link);
+        addButton.setOnClickListener(v -> showAddDialog());
 
         adapter = new ItemAdapter(visible, this);
         grid.setLayoutManager(new GridLayoutManager(this, 2));
@@ -69,10 +79,12 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
     }
 
     private void buildTabs() {
+        tabs.clearOnTabSelectedListeners();
         tabs.removeAllTabs();
         for (Catalog.Section section : Catalog.sections) {
             tabs.addTab(tabs.newTab().setText(section.title));
         }
+        tabs.addTab(tabs.newTab().setText(R.string.tab_my_links));
         if (selectedTab >= tabs.getTabCount()) {
             selectedTab = 0;
         }
@@ -96,11 +108,65 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
 
     private void showSection(int index) {
         visible.clear();
-        if (index >= 0 && index < Catalog.sections.size()) {
+        showingMyLinks = index >= Catalog.sections.size();
+        addButton.setVisibility(showingMyLinks ? View.VISIBLE : View.GONE);
+        if (showingMyLinks) {
+            visible.addAll(MyLinks.load(this));
+        } else if (index >= 0 && index < Catalog.sections.size()) {
             visible.addAll(Catalog.sections.get(index).items);
         }
         adapter.notifyDataSetChanged();
         grid.scrollToPosition(0);
+    }
+
+    private void showAddDialog() {
+        LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        int pad = (int) (getResources().getDisplayMetrics().density * 20);
+        box.setPadding(pad, pad, pad, 0);
+
+        EditText title = new EditText(this);
+        title.setHint(R.string.link_title_hint);
+        box.addView(title);
+
+        EditText url = new EditText(this);
+        url.setHint(R.string.link_url_hint);
+        url.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_URI);
+        box.addView(url);
+
+        new AlertDialog.Builder(this)
+                .setTitle(R.string.add_link)
+                .setView(box)
+                .setPositiveButton(R.string.save, (dialog, which) -> {
+                    String name = title.getText().toString().trim();
+                    String link = url.getText().toString().trim();
+                    if (link.isEmpty()) {
+                        return;
+                    }
+                    if (name.isEmpty()) {
+                        name = link;
+                    }
+                    MyLinks.add(this, name, link);
+                    showSection(selectedTab);
+                })
+                .setNegativeButton(R.string.cancel, null)
+                .show();
+    }
+
+    @Override
+    public void onItemLongClicked(Catalog.Item item) {
+        if (!showingMyLinks) {
+            return;
+        }
+        new AlertDialog.Builder(this)
+                .setTitle(item.title)
+                .setMessage(R.string.delete_link_question)
+                .setPositiveButton(R.string.delete, (dialog, which) -> {
+                    MyLinks.remove(this, item.url);
+                    showSection(selectedTab);
+                })
+                .setNegativeButton(R.string.cancel, null)
+                .show();
     }
 
     @Override
@@ -123,6 +189,13 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
         }
         String url = item.url;
         if (url == null || url.isEmpty()) {
+            return;
+        }
+        if (showingMyLinks && !MyLinks.isMedia(url)) {
+            Intent web = new Intent(this, WebViewActivity.class);
+            web.putExtra("title", item.title);
+            web.putExtra("url", url);
+            startActivity(web);
             return;
         }
         Intent intent = new Intent(this, PlayerActivity.class);

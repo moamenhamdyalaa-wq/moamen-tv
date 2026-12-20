@@ -18,6 +18,8 @@ public class ItemAdapter extends RecyclerView.Adapter<ItemAdapter.Holder> {
 
     public interface Listener {
         void onItemClicked(Catalog.Item item);
+
+        void onItemLongClicked(Catalog.Item item);
     }
 
     private final List<Catalog.Item> items;
@@ -62,6 +64,10 @@ public class ItemAdapter extends RecyclerView.Adapter<ItemAdapter.Holder> {
             holder.poster.setImageResource(R.drawable.poster_placeholder);
         }
         holder.itemView.setOnClickListener(v -> listener.onItemClicked(item));
+        holder.itemView.setOnLongClickListener(v -> {
+            listener.onItemLongClicked(item);
+            return true;
+        });
     }
 
     @Override

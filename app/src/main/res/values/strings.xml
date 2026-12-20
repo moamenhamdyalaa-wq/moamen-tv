@@ -4,4 +4,15 @@
     <string name="badge_live">مباشر</string>
     <string name="badge_series">مسلسل</string>
     <string name="error_catalog">مش قادر أجيب المحتوى. اسحب لتحت وحاول تاني.</string>
+    <string name="tab_my_links">روابطي</string>
+    <string name="add_link">إضافة رابط</string>
+    <string name="link_title_hint">الاسم</string>
+    <string name="link_url_hint">الرابط المباشر (mp4 أو m3u8)</string>
+    <string name="save">حفظ</string>
+    <string name="cancel">إلغاء</string>
+    <string name="delete">حذف</string>
+    <string name="delete_link_question">تحذف الرابط ده من روابطي؟</string>
+    <string name="added">اتضاف في روابطي</string>
+    <string name="open_in_browser">افتح في المتصفح</string>
+    <string name="my_links_subtitle">من روابطي</string>
 </resources>
