@@ -1,5 +1,5 @@
 {
- "version": 11,
+ "version": 12,
  "updated": "2026-12-20",
  "sections": [
   {
@@ -1111,6 +1111,76 @@
      "url": "https://stream.morethansports.tv:25788/mtstvstream.m3u8",
      "live": true,
      "group": "رياضة"
+    },
+    {
+     "id": "ch-aleph-news",
+     "title": "Aleph News",
+     "subtitle": "رومانيا · إخبارية",
+     "poster": "",
+     "description": "Aleph News — بث مباشر رسمي مجاني.",
+     "url": "https://streamw.m.ro/Aleph/Alephnewsmain.stream/playlist.m3u8",
+     "live": true,
+     "group": "رومانيا"
+    },
+    {
+     "id": "ch-current-time-tv",
+     "title": "Current Time TV",
+     "subtitle": "التشيك · إخبارية",
+     "poster": "",
+     "description": "Current Time TV — بث مباشر رسمي مجاني.",
+     "url": "https://rfe-video-hls-ns.akamaized.net/pangeavideo/2026/12/3/3e/3ef5dcc1-d3d9-41b8-4eab-08df5c40c93a_master.m3u8?cb=ee2b75b5e",
+     "live": true,
+     "group": "التشيك"
+    },
+    {
+     "id": "ch-euronews-albania",
+     "title": "Euronews Albania",
+     "subtitle": "ألبانيا · إخبارية",
+     "poster": "",
+     "description": "Euronews Albania — بث مباشر رسمي مجاني.",
+     "url": "http://80.90.86.194:1935/live/inradio/playlist.m3u8",
+     "live": true,
+     "group": "ألبانيا"
+    },
+    {
+     "id": "ch-kurir-tv",
+     "title": "Kurir TV",
+     "subtitle": "صربيا · إخبارية",
+     "poster": "",
+     "description": "Kurir TV — بث مباشر رسمي مجاني.",
+     "url": "https://static.am.mediaoutcast.com/storage/nQJnjJkO/nQJnjJkO/2026/12/19/VlkKEjkl/index.m3u8",
+     "live": true,
+     "group": "صربيا"
+    },
+    {
+     "id": "ch-news-21-bangla-tv",
+     "title": "News 21 Bangla TV",
+     "subtitle": "بنغلاديش · إخبارية",
+     "poster": "",
+     "description": "News 21 Bangla TV — بث مباشر رسمي مجاني.",
+     "url": "http://103.190.133.68:1935/news21live/live/playlist.m3u8",
+     "live": true,
+     "group": "بنغلاديش"
+    },
+    {
+     "id": "ch-norte-informativo-tv",
+     "title": "Norte Informativo TV",
+     "subtitle": "كوستاريكا · إخبارية",
+     "poster": "",
+     "description": "Norte Informativo TV — بث مباشر رسمي مجاني.",
+     "url": "https://videohd.live:19360/8076/8076.m3u8",
+     "live": true,
+     "group": "كوستاريكا"
+    },
+    {
+     "id": "ch-palitra-news",
+     "title": "Palitra News",
+     "subtitle": "جورجيا · إخبارية",
+     "poster": "",
+     "description": "Palitra News — بث مباشر رسمي مجاني.",
+     "url": "https://live.palitranews.ge/hls/palitratv/index.m3u8",
+     "live": true,
+     "group": "جورجيا"
     }
    ]
   }

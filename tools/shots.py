@@ -74,6 +74,18 @@ sh("adb shell input keyevent KEYCODE_BACK")
 time.sleep(2)
 
 xml = dump()
+stories = find(xml, contains="قصصي")
+tap(stories, wait=12)
+shot("07-stories.png")
+
+xml = dump()
+first = find(xml, cls="android.widget.ImageView", index=0)
+tap(first if first else (800, 500), wait=14)
+shot("08-story-player.png")
+sh("adb shell input keyevent KEYCODE_BACK")
+time.sleep(3)
+
+xml = dump()
 mine = find(xml, contains="روابطي")
 tap(mine, wait=6)
 shot("04-my-links.png")
