@@ -1,5 +1,5 @@
 {
- "version": 9,
+ "version": 10,
  "updated": "2026-12-20",
  "sections": [
   {
@@ -192,6 +192,76 @@
    "id": "live",
    "title": "قنوات مباشرة",
    "items": [
+    {
+     "id": "ch-cbs-sports-golazo-network",
+     "title": "CBS Sports Golazo",
+     "subtitle": "أمريكا · رياضة",
+     "poster": "",
+     "description": "CBS Sports Golazo Network — بث مباشر رسمي مجاني.",
+     "url": "https://morpheus-cdn.vtg.paramount.tech/gc(US)/playout/ac59ae87-802e-4ce9-be64-7ab877a8ee7d/multi.m3u8",
+     "live": true,
+     "group": "رياضة"
+    },
+    {
+     "id": "ch-bravesvision",
+     "title": "BravesVision",
+     "subtitle": "أمريكا · رياضة",
+     "poster": "",
+     "description": "BravesVision — بث مباشر رسمي مجاني.",
+     "url": "https://mlb-cuts-diamond.mlb.com/FORGE/2026/2026-12/06/fd0be5b4-148455b5-38379a6d-csvm-diamondgcp-asset.m3u8",
+     "live": true,
+     "group": "رياضة"
+    },
+    {
+     "id": "ch-astrahanru-sport",
+     "title": "أستراخان سبورت",
+     "subtitle": "روسيا · رياضة",
+     "poster": "",
+     "description": "Astrahan.Ru Sport — بث مباشر رسمي مجاني.",
+     "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
+     "live": true,
+     "group": "رياضة"
+    },
+    {
+     "id": "ch-dt-play",
+     "title": "DT Play",
+     "subtitle": "بوليفيا · رياضة",
+     "poster": "",
+     "description": "DT Play — بث مباشر رسمي مجاني.",
+     "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8",
+     "live": true,
+     "group": "رياضة"
+    },
+    {
+     "id": "ch-mnb-sport",
+     "title": "MNB Sport",
+     "subtitle": "منغوليا · رياضة",
+     "poster": "",
+     "description": "MNB Sport — بث مباشر رسمي مجاني.",
+     "url": "https://live.mnb.mn/hls/mnb_sport.stream.m3u8",
+     "live": true,
+     "group": "رياضة"
+    },
+    {
+     "id": "ch-tjk-tv",
+     "title": "TJK TV",
+     "subtitle": "تركيا · رياضة",
+     "poster": "",
+     "description": "TJK TV — بث مباشر رسمي مجاني.",
+     "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
+     "live": true,
+     "group": "رياضة"
+    },
+    {
+     "id": "ch-tr-sport",
+     "title": "TR Sport",
+     "subtitle": "إيطاليا · رياضة",
+     "poster": "",
+     "description": "TR Sport — بث مباشر رسمي مجاني.",
+     "url": "https://livetr.teleromagna.it/mia/live/playlist.m3u8",
+     "live": true,
+     "group": "رياضة"
+    },
     {
      "id": "ch-al-jazeera",
      "title": "الجزيرة",

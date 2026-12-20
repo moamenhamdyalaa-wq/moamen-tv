@@ -1,6 +1,7 @@
 package com.moamen.tv;
 
 import android.content.Intent;
+import android.net.Uri;
 import android.os.Bundle;
 import android.text.InputType;
 import android.view.View;
@@ -9,7 +10,10 @@ import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.ProgressBar;
 import android.widget.TextView;
+import android.widget.Toast;
 
+import androidx.activity.result.ActivityResultLauncher;
+import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.appcompat.app.AlertDialog;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.recyclerview.widget.GridLayoutManager;
@@ -21,6 +25,12 @@ import com.google.android.material.button.MaterialButton;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import com.google.android.material.tabs.TabLayout;
 
+import java.io.BufferedReader;
+import java.io.InputStream;
+import java.io.InputStreamReader;
+import java.net.HttpURLConnection;
+import java.net.URL;
+import java.nio.charset.StandardCharsets;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -42,6 +52,7 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
     private ItemAdapter adapter;
     private int selectedTab = 0;
     private UpdateChecker.Release pendingRelease;
+    private ActivityResultLauncher<String[]> filePicker;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -51,6 +62,20 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
         MaterialToolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
         toolbar.setSubtitle("v" + BuildConfig.VERSION_NAME);
+        toolbar.inflateMenu(R.menu.main_menu);
+        toolbar.setOnMenuItemClickListener(item -> {
+            if (item.getItemId() == R.id.action_import_m3u) {
+                showImportDialog();
+                return true;
+            }
+            return false;
+        });
+
+        filePicker = registerForActivityResult(new ActivityResultContracts.OpenDocument(), uri -> {
+            if (uri != null) {
+                importFromUri(uri);
+            }
+        });
 
         grid = findViewById(R.id.grid);
         tabs = findViewById(R.id.tabs);
@@ -164,6 +189,23 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
         if (showingMyLinks) {
             visible.addAll(MyLinks.load(this));
         } else if (index >= 0 && index < Catalog.sections.size()) {
+            if ("live".equals(Catalog.sections.get(index).id)) {
+                List<MyChannels.Channel> mine = MyChannels.load(this);
+                if (!mine.isEmpty()) {
+                    Catalog.Item header = new Catalog.Item();
+                    header.header = true;
+                    header.title = getString(R.string.my_channels_group);
+                    visible.add(header);
+                    for (MyChannels.Channel channel : mine) {
+                        Catalog.Item item = new Catalog.Item();
+                        item.title = channel.name;
+                        item.subtitle = channel.group.isEmpty() ? "اشتراكي" : channel.group;
+                        item.url = channel.url;
+                        item.live = true;
+                        visible.add(item);
+                    }
+                }
+            }
             String currentGroup = "";
             for (Catalog.Item item : Catalog.sections.get(index).items) {
                 if (item.group != null && !item.group.isEmpty() && !item.group.equals(currentGroup)) {
@@ -178,6 +220,96 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
         }
         adapter.notifyDataSetChanged();
         grid.scrollToPosition(0);
+    }
+
+    private void showImportDialog() {
+        LinearLayout box = new LinearLayout(this);
+        box.setOrientation(LinearLayout.VERTICAL);
+        int pad = (int) (getResources().getDisplayMetrics().density * 20);
+        box.setPadding(pad, pad, pad, 0);
+
+        EditText link = new EditText(this);
+        link.setHint(R.string.m3u_hint);
+        link.setInputType(InputType.TYPE_CLASS_TEXT | InputType.TYPE_TEXT_VARIATION_URI);
+        box.addView(link);
+
+        TextView note = new TextView(this);
+        note.setText(R.string.subscription_note);
+        note.setTextSize(11);
+        box.addView(note);
+
+        new AlertDialog.Builder(this)
+                .setTitle(R.string.import_m3u)
+                .setView(box)
+                .setPositiveButton(R.string.import_from_link, (dialog, which) -> {
+                    String url = link.getText().toString().trim();
+                    if (!url.isEmpty()) {
+                        importFromUrl(url);
+                    }
+                })
+                .setNeutralButton(R.string.import_from_file, (dialog, which) -> filePicker.launch(new String[]{"*/*"}))
+                .setNegativeButton(R.string.cancel, null)
+                .show();
+    }
+
+    private void importFromUrl(String url) {
+        Toast.makeText(this, R.string.import_m3u, Toast.LENGTH_SHORT).show();
+        new Thread(() -> {
+            String text = null;
+            try {
+                HttpURLConnection connection = (HttpURLConnection) new URL(url).openConnection();
+                connection.setConnectTimeout(20000);
+                connection.setReadTimeout(20000);
+                if (connection.getResponseCode() == 200) {
+                    BufferedReader reader = new BufferedReader(new InputStreamReader(
+                            connection.getInputStream(), StandardCharsets.UTF_8));
+                    StringBuilder sb = new StringBuilder();
+                    String line;
+                    while ((line = reader.readLine()) != null) {
+                        sb.append(line).append('\n');
+                    }
+                    reader.close();
+                    text = sb.toString();
+                }
+                connection.disconnect();
+            } catch (Exception ignored) {
+            }
+            finishImport(text);
+        }).start();
+    }
+
+    private void importFromUri(Uri uri) {
+        new Thread(() -> {
+            String text = null;
+            try {
+                InputStream in = getContentResolver().openInputStream(uri);
+                if (in != null) {
+                    BufferedReader reader = new BufferedReader(new InputStreamReader(in, StandardCharsets.UTF_8));
+                    StringBuilder sb = new StringBuilder();
+                    String line;
+                    while ((line = reader.readLine()) != null) {
+                        sb.append(line).append('\n');
+                    }
+                    reader.close();
+                    text = sb.toString();
+                }
+            } catch (Exception ignored) {
+            }
+            finishImport(text);
+        }).start();
+    }
+
+    private void finishImport(String text) {
+        List<MyChannels.Channel> channels = MyChannels.parse(text);
+        runOnUiThread(() -> {
+            if (channels.isEmpty()) {
+                Toast.makeText(this, R.string.import_failed, Toast.LENGTH_LONG).show();
+                return;
+            }
+            MyChannels.save(this, channels);
+            Toast.makeText(this, getString(R.string.import_done, channels.size()), Toast.LENGTH_LONG).show();
+            showSection(selectedTab);
+        });
     }
 
     private void showAddDialog() {

@@ -17,4 +17,13 @@
     <string name="my_links_subtitle">من روابطي</string>
     <string name="update_now">تحديث</string>
     <string name="update_later">بعدين</string>
+    <string name="import_m3u">استيراد اشتراكي (M3U)</string>
+    <string name="my_channels_group">قنواتي (اشتراكي)</string>
+    <string name="m3u_hint">لينك الـM3U بتاع اشتراكك</string>
+    <string name="import_from_link">استيراد من لينك</string>
+    <string name="import_from_file">من ملف</string>
+    <string name="import_done">اتضاف %1$d قناة على جهازك</string>
+    <string name="import_failed">مش قادر أقرا الاشتراك</string>
+    <string name="clear_subscription">مسح الاشتراك</string>
+    <string name="subscription_note">الاشتراك بيتحفظ على جهازك بس ومش بيتبعت لأي مكان.</string>
 </resources>
