@@ -34,6 +34,8 @@ jobs:
           gradle-version: '8.7'
 
       - name: Build release APK
+        env:
+          BUILD_NUMBER: ${{ github.run_number }}
         run: gradle assembleRelease --no-daemon --stacktrace
 
       - uses: actions/upload-artifact@v4
