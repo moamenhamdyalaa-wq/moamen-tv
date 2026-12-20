@@ -3,10 +3,10 @@ package com.moamen.tv;
 import android.content.Intent;
 import android.os.Bundle;
 import android.text.InputType;
-import android.widget.EditText;
-import android.widget.LinearLayout;
-import android.widget.Toast;
 import android.view.View;
+import android.widget.EditText;
+import android.widget.ImageButton;
+import android.widget.LinearLayout;
 import android.widget.ProgressBar;
 import android.widget.TextView;
 
@@ -17,6 +17,7 @@ import androidx.recyclerview.widget.RecyclerView;
 import androidx.swiperefreshlayout.widget.SwipeRefreshLayout;
 
 import com.google.android.material.appbar.MaterialToolbar;
+import com.google.android.material.button.MaterialButton;
 import com.google.android.material.floatingactionbutton.FloatingActionButton;
 import com.google.android.material.tabs.TabLayout;
 
@@ -31,10 +32,16 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
     private TextView error;
     private SwipeRefreshLayout refresh;
     private FloatingActionButton addButton;
+    private LinearLayout updateBanner;
+    private TextView updateText;
+    private MaterialButton updateButton;
+    private ImageButton updateClose;
+
     private boolean showingMyLinks = false;
     private final List<Catalog.Item> visible = new ArrayList<>();
     private ItemAdapter adapter;
     private int selectedTab = 0;
+    private UpdateChecker.Release pendingRelease;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -43,6 +50,7 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
 
         MaterialToolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
+        toolbar.setSubtitle("v" + BuildConfig.VERSION_NAME);
 
         grid = findViewById(R.id.grid);
         tabs = findViewById(R.id.tabs);
@@ -50,14 +58,57 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
         error = findViewById(R.id.error);
         refresh = findViewById(R.id.refresh);
         addButton = findViewById(R.id.add_link);
+        updateBanner = findViewById(R.id.update_banner);
+        updateText = findViewById(R.id.update_text);
+        updateButton = findViewById(R.id.update_button);
+        updateClose = findViewById(R.id.update_close);
+
         addButton.setOnClickListener(v -> showAddDialog());
+        updateButton.setOnClickListener(v -> UpdateChecker.startUpdate(this, pendingRelease));
+        updateClose.setOnClickListener(v -> {
+            if (pendingRelease != null) {
+                UpdateChecker.dismiss(this, pendingRelease.versionCode);
+            }
+            updateBanner.setVisibility(View.GONE);
+        });
 
         adapter = new ItemAdapter(visible, this);
-        grid.setLayoutManager(new GridLayoutManager(this, 2));
+        final GridLayoutManager layoutManager = new GridLayoutManager(this, 2);
+        layoutManager.setSpanSizeLookup(new GridLayoutManager.SpanSizeLookup() {
+            @Override
+            public int getSpanSize(int position) {
+                if (position >= 0 && position < visible.size() && visible.get(position).header) {
+                    return 2;
+                }
+                return 1;
+            }
+        });
+        grid.setLayoutManager(layoutManager);
         grid.setAdapter(adapter);
 
         refresh.setOnRefreshListener(this::loadCatalog);
         loadCatalog();
+        checkUpdates();
+    }
+
+    private void checkUpdates() {
+        new Thread(() -> {
+            UpdateChecker.Release release = UpdateChecker.fetch();
+            runOnUiThread(() -> {
+                if (release == null || release.apkUrl.isEmpty()) {
+                    return;
+                }
+                if (release.versionCode <= BuildConfig.VERSION_CODE) {
+                    return;
+                }
+                if (UpdateChecker.isDismissed(this, release.versionCode)) {
+                    return;
+                }
+                pendingRelease = release;
+                updateText.setText("نسخة جديدة " + release.tag + " متاحة");
+                updateBanner.setVisibility(View.VISIBLE);
+            });
+        }).start();
     }
 
     private void loadCatalog() {
@@ -113,7 +164,17 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
         if (showingMyLinks) {
             visible.addAll(MyLinks.load(this));
         } else if (index >= 0 && index < Catalog.sections.size()) {
-            visible.addAll(Catalog.sections.get(index).items);
+            String currentGroup = "";
+            for (Catalog.Item item : Catalog.sections.get(index).items) {
+                if (item.group != null && !item.group.isEmpty() && !item.group.equals(currentGroup)) {
+                    currentGroup = item.group;
+                    Catalog.Item header = new Catalog.Item();
+                    header.header = true;
+                    header.title = currentGroup;
+                    visible.add(header);
+                }
+                visible.add(item);
+            }
         }
         adapter.notifyDataSetChanged();
         grid.scrollToPosition(0);
@@ -155,7 +216,7 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
 
     @Override
     public void onItemLongClicked(Catalog.Item item) {
-        if (!showingMyLinks) {
+        if (!showingMyLinks || item.header) {
             return;
         }
         new AlertDialog.Builder(this)
@@ -171,6 +232,9 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
 
     @Override
     public void onItemClicked(Catalog.Item item) {
+        if (item.header) {
+            return;
+        }
         if (item.isSeries()) {
             Intent intent = new Intent(this, DetailActivity.class);
             intent.putExtra("title", item.title);
@@ -191,7 +255,8 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
         if (url == null || url.isEmpty()) {
             return;
         }
-        if (showingMyLinks && !MyLinks.isMedia(url)) {
+        boolean openInBrowser = item.web || (showingMyLinks && !MyLinks.isMedia(url));
+        if (openInBrowser) {
             Intent web = new Intent(this, WebViewActivity.class);
             web.putExtra("title", item.title);
             web.putExtra("url", url);

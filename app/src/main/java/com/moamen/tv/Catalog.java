@@ -38,6 +38,9 @@ public class Catalog {
         public String description = "";
         public String url = "";
         public boolean live = false;
+        public boolean web = false;
+        public boolean header = false;
+        public String group = "";
         public final List<Episode> episodes = new ArrayList<>();
 
         public boolean isSeries() {
@@ -144,6 +147,8 @@ public class Catalog {
         item.description = json.optString("description");
         item.url = json.optString("url");
         item.live = json.optBoolean("live", false);
+        item.web = json.optBoolean("web", false);
+        item.group = json.optString("group");
         JSONArray episodesJson = json.optJSONArray("episodes");
         if (episodesJson != null) {
             for (int i = 0; i < episodesJson.length(); i++) {

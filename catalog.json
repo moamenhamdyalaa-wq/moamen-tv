@@ -1,91 +1,664 @@
 {
-  "version": 1,
-  "updated": "2026-12-20",
-  "sections": [
+ "version": 3,
+ "updated": "2026-12-20",
+ "sections": [
+  {
+   "id": "classics",
+   "title": "كلاسيكيات",
+   "items": [
     {
-      "id": "movies",
-      "title": "أفلام كلاسيكية",
-      "items": [
-        {
-          "id": "nosferatu",
-          "title": "نوسفيراتو",
-          "subtitle": "١٩٢٢ · رعب صامت",
-          "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/90/Nosferatu_poster_%28Albin_Grau%2C_1922%29_1.jpg/330px-Nosferatu_poster_%28Albin_Grau%2C_1922%29_1.jpg",
-          "description": "فيلم الرعب الصامت الكلاسيكي للمخرج فريدريش فيلهلم مورنو، ملكية عامة.",
-          "url": "https://archive.org/download/nosferatu-1922/Nosferatu%20(1922).mp4"
-        },
-        {
-          "id": "the-general",
-          "title": "الجنرال",
-          "subtitle": "١٩٢٦ · كوميديا صامتة",
-          "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_General_%281926%29_-_Movie_Poster_2.png/330px-The_General_%281926%29_-_Movie_Poster_2.png",
-          "description": "باستر كيتون في واحد من أعظم أفلام الكوميديا الصامتة، ملكية عامة.",
-          "url": "https://archive.org/download/TheGeneral/The_General_512kb.mp4"
-        },
-        {
-          "id": "his-girl-friday",
-          "title": "His Girl Friday",
-          "subtitle": "١٩٤٠ · كوميديا",
-          "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/His_Girl_Friday_%281940_poster%29_crop.jpg/330px-His_Girl_Friday_%281940_poster%29_crop.jpg",
-          "description": "كوميديا صحفية كلاسيكية بطولة كاري غرانت وروزاليند راسل، ملكية عامة.",
-          "url": "https://archive.org/download/HisGirlFriday/MoviePowderPresentsHisGirlFriday.mp4"
-        }
-      ]
+     "id": "nosferatu",
+     "title": "نوسفيراتو",
+     "subtitle": "١٩٢٢ · رعب صامت",
+     "poster": "https://thumb.wikimedia.org/wikipedia/en/thumb/9/90/Nosferatu_poster_%28Albin_Grau%2C_1922%29_1.jpg/330px-Nosferatu_poster_%28Albin_Grau%2C_1922%29_1.jpg",
+     "description": "فيلم الرعب الصامت الكلاسيكي للمخرج فريدريش فيلهلم مورنو، ملكية عامة.",
+     "url": "https://archive.org/download/nosferatu-1922/Nosferatu%20(1922).mp4"
     },
     {
-      "id": "animation",
-      "title": "أنيميشن مفتوح",
-      "items": [
-        {
-          "id": "sintel",
-          "title": "Sintel",
-          "subtitle": "٢٠١٠ · أنيميشن",
-          "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/330px-Sintel_poster.jpg",
-          "description": "فيلم أنيميشن قصير من Blender Foundation، مرخّص Creative Commons.",
-          "url": "https://archive.org/download/Sintel/sintel-2048-stereo.mp4"
-        },
-        {
-          "id": "elephants-dream",
-          "title": "Elephants Dream",
-          "subtitle": "٢٠٠٦ · أنيميشن",
-          "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/ElephantsDreamPoster.jpg/330px-ElephantsDreamPoster.jpg",
-          "description": "أول فيلم مفتوح المصدر من Blender، مرخّص Creative Commons.",
-          "url": "https://archive.org/download/ElephantsDream/ed_hd.mp4"
-        }
-      ]
+     "id": "the-general",
+     "title": "الجنرال",
+     "subtitle": "١٩٢٦ · كوميديا صامتة",
+     "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/The_General_%281926%29_-_Movie_Poster_2.png/330px-The_General_%281926%29_-_Movie_Poster_2.png",
+     "description": "باستر كيتون في واحد من أعظم أفلام الكوميديا الصامتة، ملكية عامة.",
+     "url": "https://archive.org/download/TheGeneral/The_General_512kb.mp4"
     },
     {
-      "id": "live",
-      "title": "قنوات مباشرة",
-      "items": [
-        {
-          "id": "aljazeera",
-          "title": "الجزيرة",
-          "subtitle": "بث مباشر",
-          "poster": "",
-          "description": "البث المباشر الرسمي لقناة الجزيرة.",
-          "url": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8",
-          "live": true
-        },
-        {
-          "id": "dw-arabic",
-          "title": "DW عربية",
-          "subtitle": "بث مباشر",
-          "poster": "",
-          "description": "البث المباشر الرسمي لقناة DW عربية.",
-          "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
-          "live": true
-        },
-        {
-          "id": "france24-ar",
-          "title": "فرانس ٢٤ عربية",
-          "subtitle": "بث مباشر",
-          "poster": "",
-          "description": "البث المباشر الرسمي لقناة فرانس ٢٤ بالعربية.",
-          "url": "https://static.france24.com/live/F24_AR_HI_HLS/live_web.m3u8",
-          "live": true
-        }
-      ]
+     "id": "his-girl-friday",
+     "title": "His Girl Friday",
+     "subtitle": "١٩٤٠ · كوميديا",
+     "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/His_Girl_Friday_%281940_poster%29_crop.jpg/330px-His_Girl_Friday_%281940_poster%29_crop.jpg",
+     "description": "كوميديا صحفية كلاسيكية بطولة كاري غرانت وروزاليند راسل، ملكية عامة.",
+     "url": "https://archive.org/download/HisGirlFriday/MoviePowderPresentsHisGirlFriday.mp4"
     }
-  ]
+   ]
+  },
+  {
+   "id": "loc",
+   "title": "أرشيف أمريكي",
+   "items": [
+    {
+     "id": "loc-0",
+     "title": "Cicada",
+     "subtitle": "1939 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/02757922/02757922.gif",
+     "description": "فيلم وثائقي قصير عن دورة حياة حشرة الزيز، تصوير ماكرو سنة ١٩٣٩.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/02757922/02757922.mp4"
+    },
+    {
+     "id": "loc-1",
+     "title": "American scrapbook",
+     "subtitle": "1954 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/01167887/01167887.gif",
+     "description": "حوليات أمريكية مصوّرة من خمسينيات القرن الماضي.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/01167887/01167887.mp4"
+    },
+    {
+     "id": "loc-2",
+     "title": "Manchukuo",
+     "subtitle": "1938 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/01836472/01836472.gif",
+     "description": "شريط وثائقي من ١٩٣٨ عن منطقة منشوريا.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/01836472/01836472.mp4"
+    },
+    {
+     "id": "loc-3",
+     "title": "News parade of the year 1945",
+     "subtitle": "1945 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00056155/00056155.gif",
+     "description": "أخبار العالم في عام ١٩٤٥ كما صوّرتها كاميرات الأخبار.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00056155/00056155.mp4"
+    },
+    {
+     "id": "loc-4",
+     "title": "From wheat to bread",
+     "subtitle": "1945 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00050768/00050768.gif",
+     "description": "رحلة القمح من الحقل إلى رغيف الخبز، فيلم تعليمي من ١٩٤٥.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00050768/00050768.mp4"
+    },
+    {
+     "id": "loc-5",
+     "title": "Buying a cow",
+     "subtitle": "1908 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00010518/00010518.gif",
+     "description": "فيلم صامت مبكر من ١٩٠٨ عن زوجين يشتريان بقرة.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00010518/00010518.mp4"
+    },
+    {
+     "id": "loc-6",
+     "title": "The rival brothers' patriotism",
+     "subtitle": "1911 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00830144/00830144.gif",
+     "description": "فيلم صامت قصير من ١٩١١ عن شقيقين متنافسين في الحرب الأهلية الأمريكية.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00830144/00830144.mp4"
+    },
+    {
+     "id": "loc-7",
+     "title": "Dud leaves home",
+     "subtitle": "1919 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00008602/00008602.gif",
+     "description": "كوميديا قصيرة من ١٩١٩ عن فتى يترك بيت أهله.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00008602/00008602.mp4"
+    },
+    {
+     "id": "loc-12",
+     "title": "King Edward's funeral, 1910 [2]",
+     "subtitle": "1910 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/01808210/01808210.gif",
+     "description": "موكب جنازة الملك إدوارد السابع في لندن سنة ١٩١٠.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/01808210/01808210.mp4"
+    },
+    {
+     "id": "loc-14",
+     "title": "Shall we prepare?",
+     "subtitle": "1916 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/01204275/01204275.gif",
+     "description": "روزفلت يدعو للاستعداد العسكري قبل دخول أمريكا الحرب العالمية الأولى.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/01204275/01204275.mp4"
+    },
+    {
+     "id": "loc-18",
+     "title": "President Harding and Calvin Coolidge [1]",
+     "subtitle": "1920 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/01632887/01632887.gif",
+     "description": "حفل تنصيب هاردينج وكوليدج سنة ١٩٢٠.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/01632887/01632887.mp4"
+    },
+    {
+     "id": "loc-19",
+     "title": "President Wilson arrives in New York to lead fourth Liberty Loan parade [1918]",
+     "subtitle": "1918 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00012970/00012970.gif",
+     "description": "الرئيس ويلسون يقود موكب قروض الحرب في نيويورك ١٩١٨.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00012970/00012970.mp4"
+    },
+    {
+     "id": "loc-20",
+     "title": "Women suffragettes visit TR at Sagamore [1917]",
+     "subtitle": "1917 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00012917/00012917.gif",
+     "description": "ناشطات حق التصويت للنساء يزرن الرئيس الأمريكي الأسبق تيودور روزفلت ١٩١٧.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00012917/00012917.mp4"
+    },
+    {
+     "id": "loc-21",
+     "title": "Last known home of Czar Nicholas",
+     "subtitle": "1918 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/01808024/01808024.gif",
+     "description": "لقطات لبيت التاجر إيباتيف، آخر مكان عاش فيه القيصر نيكولاس الثاني.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/01808024/01808024.mp4"
+    },
+    {
+     "id": "loc-22",
+     "title": "A visit to Theodore Roosevelt at his home at Sagamore Hill, Oyster Bay, L.I., 1912",
+     "subtitle": "1920 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00180631/00180631.gif",
+     "description": "زيارة مصوّرة لروزفلت في بيته سنة ١٩١٢.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00180631/00180631.mp4"
+    },
+    {
+     "id": "loc-23",
+     "title": "President McKinley's funeral, 1901. [No. 1]",
+     "subtitle": "1901 · أرشيف",
+     "poster": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00013542/00013542.gif",
+     "description": "مراسم جنازة الرئيس الأمريكي ماكينلي سنة ١٩٠١.",
+     "url": "https://tile.loc.gov/storage-services/service/mbrs/ntscrm/00013542/00013542.mp4"
+    }
+   ]
+  },
+  {
+   "id": "animation",
+   "title": "أنيميشن",
+   "items": [
+    {
+     "id": "sintel",
+     "title": "Sintel",
+     "subtitle": "٢٠١٠ · أنيميشن",
+     "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Sintel_poster.jpg/330px-Sintel_poster.jpg",
+     "description": "فيلم أنيميشن قصير من Blender Foundation، مرخّص Creative Commons.",
+     "url": "https://archive.org/download/Sintel/sintel-2048-stereo.mp4"
+    },
+    {
+     "id": "elephants-dream",
+     "title": "Elephants Dream",
+     "subtitle": "٢٠٠٦ · أنيميشن",
+     "poster": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/ElephantsDreamPoster.jpg/330px-ElephantsDreamPoster.jpg",
+     "description": "أول فيلم مفتوح المصدر من Blender، مرخّص Creative Commons.",
+     "url": "https://archive.org/download/ElephantsDream/ed_hd.mp4"
+    }
+   ]
+  },
+  {
+   "id": "kan",
+   "title": "كان ١١",
+   "items": [
+    {
+     "id": "kan-p-988124",
+     "title": "עמק הבכא",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/v0dbfhi4/1920x1080-with-logo_%D7%A2%D7%9E%D7%A7-%D7%94%D7%91%D7%9B%D7%90.jpg?width=288&height=162&v=1dc80b911d2b940",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-988124/",
+     "web": true
+    },
+    {
+     "id": "kan-p-971763",
+     "title": "נשיא בגובה העיניים",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/vqpduoj0/1920x1080-with-logo-%D7%A0%D7%A9%D7%99%D7%90-%D7%91%D7%92%D7%95%D7%91%D7%94-%D7%94%D7%A2%D7%99%D7%A0%D7%99%D7%99%D7%9D.jpg?width=288&height=162&v=1dc588235e512b0",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-971763/",
+     "web": true
+    },
+    {
+     "id": "kan-p-551537",
+     "title": "הדווקאים",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/d4uny1ob/1920x1080-with-logo-%D7%94%D7%93%D7%95%D7%95%D7%A7%D7%90%D7%99%D7%9D.jpg?width=288&height=162&v=1dc5a0d80749170",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-551537/",
+     "web": true
+    },
+    {
+     "id": "kan-p-971723",
+     "title": "אין אריות בתל אביב",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/2njhc3mg/1920x1080-with-logo-%D7%90%D7%99%D7%9F-%D7%90%D7%A8%D7%99%D7%95%D7%AA-%D7%91%D7%AA%D7%9C-%D7%90%D7%91%D7%99%D7%91.jpg?width=288&height=162&v=1dc587c7c461930",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-971723/",
+     "web": true
+    },
+    {
+     "id": "kan-p-921341",
+     "title": "הרועה | סיפורו של הנס ברוייר",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/yk0mzuzv/1920x1080-with-logo-%D7%94%D7%A8%D7%95%D7%A2%D7%94-%D7%A1%D7%99%D7%A4%D7%95%D7%A8%D7%95-%D7%A9%D7%9C-%D7%94%D7%A0%D7%A1-%D7%91%D7%A8%D7%95%D7%99%D7%99%D7%A8_.jpg?width=288&height=162&v=1dc684081c04790",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-921341/",
+     "web": true
+    },
+    {
+     "id": "kan-p-978325",
+     "title": "חלומו של אבידן",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/5qdafngq/1920x1080-with-logo-%D7%97%D7%9C%D7%95%D7%9E%D7%95-%D7%A9%D7%9C-%D7%90%D7%91%D7%99%D7%93%D7%9F.jpg?width=288&height=162&v=1dc6844adb530f0",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-978325/",
+     "web": true
+    },
+    {
+     "id": "kan-p-921308",
+     "title": "הילדים של כולנו",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/nxwnizto/1920x1080-with-logo-%D7%94%D7%99%D7%9C%D7%93%D7%99%D7%9D-%D7%A9%D7%9C-%D7%9B%D7%95%D7%9C%D7%A0%D7%95.jpg?width=288&height=162&v=1dc5a0c52628d10",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-921308/",
+     "web": true
+    },
+    {
+     "id": "kan-p-971751",
+     "title": "שלושה יוסי",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/5bgcgbpj/1920x1080-with-logo-%D7%A9%D7%9C%D7%95%D7%A9%D7%94-%D7%99%D7%95%D7%A1%D7%99.jpg?width=288&height=162&v=1dc58813f1357d0",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-971751/",
+     "web": true
+    },
+    {
+     "id": "kan-p-551579",
+     "title": "החלון הרביעי",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/nttc1ijx/1920x1080-with-logo-%D7%94%D7%97%D7%9C%D7%95%D7%9F-%D7%94%D7%A8%D7%91%D7%99%D7%A2%D7%99.jpg?width=288&height=162&v=1dc683e353614b0",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-551579/",
+     "web": true
+    },
+    {
+     "id": "kan-p-971708",
+     "title": "הייתם צריכים להיות שם",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/k2dpiksa/1920x1080-with-logo-%D7%94%D7%99%D7%99%D7%AA%D7%9D-%D7%A6%D7%A8%D7%99%D7%9B%D7%99%D7%9D-%D7%9C%D7%94%D7%99%D7%95%D7%AA-%D7%A9%D7%9D.jpg?width=288&height=162&v=1dc587b12235780",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-971708/",
+     "web": true
+    },
+    {
+     "id": "kan-p-978324",
+     "title": "הכתר האבוד | תעלומות הדפים האבודים",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/colhz3o5/1920x1080-with-logo-%D7%94%D7%9B%D7%AA%D7%A8-%D7%94%D7%90%D7%91%D7%95%D7%93_.jpg?width=288&height=162&v=1dc6843b8808440",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-978324/",
+     "web": true
+    },
+    {
+     "id": "kan-p-988109",
+     "title": "רעב - מחתרת רופאי גטו ורשה",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/5s1n3avm/poster-image-big_1200x1800_%D7%A8%D7%A2%D7%91_%D7%9E%D7%97%D7%AA%D7%A8%D7%AA-%D7%A8%D7%95%D7%A4%D7%90%D7%99-%D7%92%D7%98%D7%95-%D7%95%D7%A8%D7%A9%D7%94.jpg?width=288&height=162&v=1dc80b6e01ef280",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-988109/",
+     "web": true
+    },
+    {
+     "id": "kan-p-971738",
+     "title": "הרב קוק | מותו של גיבור",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/bdyb12rq/1920x1080-with-logo-%D7%94%D7%A8%D7%91-%D7%A7%D7%95%D7%A7-%D7%9E%D7%95%D7%AA%D7%95-%D7%A9%D7%9C-%D7%92%D7%99%D7%91%D7%95%D7%A8.jpg?width=288&height=162&v=1dc587e23e55d30",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-971738/",
+     "web": true
+    },
+    {
+     "id": "kan-p-13189",
+     "title": "צל כבד",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/q04dlr3x/https-kanstaticazureedgenet-download-pictures-2021-4-29-imgid-51876_aa.jpeg?width=288&height=162&v=1daeb766bb65270",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-13189/",
+     "web": true
+    },
+    {
+     "id": "kan-p-372773",
+     "title": "רצח בקולנוע צפון",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/4s4fkmjv/%D7%A8%D7%A6%D7%97-%D7%91%D7%A7%D7%95%D7%9C%D7%A0%D7%95%D7%A2-%D7%A6%D7%A4%D7%95%D7%9F_169-%D7%9C%D7%95%D7%92%D7%95.jpg?width=288&height=162&v=1d98d5cf39a65b0",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-372773/",
+     "web": true
+    },
+    {
+     "id": "kan-p-372801",
+     "title": "ברונקה - זעם",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/qdrphozg/%D7%9C%D7%90%D7%AA%D7%A8-%D7%A2%D7%9D-%D7%9C%D7%95%D7%92%D7%95.jpg?width=288&height=162&v=1d98d5e71c7c4e0",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-372801/",
+     "web": true
+    },
+    {
+     "id": "kan-p-372829",
+     "title": "על כסא הבמאי יושבת אישה",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/w2shcuky/1920x1080-nologo.jpg?width=288&height=162&v=1d98d62078553f0",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-372829/",
+     "web": true
+    },
+    {
+     "id": "kan-p-372874",
+     "title": "בחזרה לצ'רנוביל",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/bpmlnynd/1_cover-image_1920x1080.jpg?width=288&height=162&v=1d98d689aaaa490",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-372874/",
+     "web": true
+    },
+    {
+     "id": "kan-p-372886",
+     "title": "הפרטיזן עם מצלמת הלייקה",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/xjklbpud/1_cover-image_1920x1080.jpg?width=288&height=162&v=1d98d6a2f36a360",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-372886/",
+     "web": true
+    },
+    {
+     "id": "kan-p-326396",
+     "title": "יומני בודפשט",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/0wxnoasv/1920x1080.jpg?width=288&height=162&v=1d98d6c4cbb54b0",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-326396/",
+     "web": true
+    },
+    {
+     "id": "kan-p-372889",
+     "title": "משפט הבנקאים",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/lsqlq113/1_cover-image_1920x1080.jpg?width=288&height=162&v=1d98d6d7079ea50",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-372889/",
+     "web": true
+    },
+    {
+     "id": "kan-p-372904",
+     "title": "ילדי השלום",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/ij3gvpp4/1_cover-image_1920x1080.jpg?width=288&height=162&v=1d98d70a4cfb6b0",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-372904/",
+     "web": true
+    },
+    {
+     "id": "kan-p-372903",
+     "title": "מצרים, שיר אהבה",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/ynahqjkm/imgid-81228_a.jpeg?width=288&height=162&v=1d98d711fdc6a60",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-372903/",
+     "web": true
+    },
+    {
+     "id": "kan-p-372892",
+     "title": "40 צעדים",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/2wtbswqx/1_cover-image_1920x1080.jpg?width=288&height=162&v=1d98d727ccc6b20",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-372892/",
+     "web": true
+    },
+    {
+     "id": "kan-p-395064",
+     "title": "ארבע שעות ביום",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/simll3kb/1_cover-image_1920x1080.jpg?width=288&height=162&v=1d99ec9c52d3670",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-395064/",
+     "web": true
+    },
+    {
+     "id": "kan-p-393692",
+     "title": "לצאת מבוסייר",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/4okp3lyz/1_cover-image_1920x1080.jpg?width=288&height=162&v=1d99ecc067a36d0",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-393692/",
+     "web": true
+    },
+    {
+     "id": "kan-p-372899",
+     "title": "מוטי קירשנבאום",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/1ufddvmw/1_cover-image_1920x1080.jpg?width=288&height=162&v=1d9a1ce6fd78330",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-372899/",
+     "web": true
+    },
+    {
+     "id": "kan-p-372896",
+     "title": "חיים בצל המוות",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/3r1bb4qi/1_cover-image_1920x1080.jpg?width=288&height=162&v=1d9a1d4950f0af0",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-372896/",
+     "web": true
+    },
+    {
+     "id": "kan-p-393333",
+     "title": "סאבוטז'",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/a30ozoav/1_cover-image_1920x1080.jpg?width=288&height=162&v=1dbb1caf09e2dd0",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-393333/",
+     "web": true
+    },
+    {
+     "id": "kan-p-394880",
+     "title": "לילות קיץ",
+     "subtitle": "كان ١١ · موقع رسمي",
+     "poster": "https://www.kan.org.il/media/m4tkodf1/1_cover-image_1920x1080.jpg?width=288&height=162&v=1d99ea1fae56080",
+     "description": "فيلم من قناة كان ١١ العامة الإسرائيلية، بيفتح على صفحته الرسمية جوه التطبيق.",
+     "url": "https://www.kan.org.il/content/kan/kan-11/p-394880/",
+     "web": true
+    }
+   ]
+  },
+  {
+   "id": "live",
+   "title": "قنوات مباشرة",
+   "items": [
+    {
+     "id": "kan-site",
+     "title": "كان ١١ — الموقع الرسمي",
+     "subtitle": "إسرائيل · موقع",
+     "poster": "",
+     "description": "موقع هيئة البث العامة الإسرائيلية (كان). البث والمحتوى بيفتحوا على الموقع الرسمي جوه التطبيق.",
+     "url": "https://www.kan.org.il/",
+     "web": true,
+     "group": "إسرائيل"
+    },
+    {
+     "id": "ch-al-jazeera",
+     "title": "الجزيرة",
+     "subtitle": "قطر · إخبارية",
+     "poster": "",
+     "description": "Al Jazeera — بث مباشر رسمي مجاني.",
+     "url": "https://live-hls-web-aja.getaj.net/AJA/index.m3u8",
+     "live": true,
+     "group": "قطر"
+    },
+    {
+     "id": "ch-al-jazeera-mubasher",
+     "title": "الجزيرة مباشر",
+     "subtitle": "قطر · إخبارية",
+     "poster": "",
+     "description": "Al Jazeera Mubasher — بث مباشر رسمي مجاني.",
+     "url": "https://live-hls-apps-ajm-fa.getaj.net/AJM/index.m3u8",
+     "live": true,
+     "group": "قطر"
+    },
+    {
+     "id": "ch-al-arabiya",
+     "title": "العربية",
+     "subtitle": "الإمارات · إخبارية",
+     "poster": "",
+     "description": "Al Arabiya — بث مباشر رسمي مجاني.",
+     "url": "https://live.alarabiya.net/alarabiapublish/alarabiya.smil/playlist.m3u8",
+     "live": true,
+     "group": "الإمارات"
+    },
+    {
+     "id": "ch-al-hadath",
+     "title": "الحدث",
+     "subtitle": "الإمارات · إخبارية",
+     "poster": "",
+     "description": "Al Hadath — بث مباشر رسمي مجاني.",
+     "url": "https://av.alarabiya.net/alarabiapublish/alhadath.smil/playlist.m3u8",
+     "live": true,
+     "group": "الإمارات"
+    },
+    {
+     "id": "ch-sky-news-arabia",
+     "title": "سكاي نيوز عربية",
+     "subtitle": "الإمارات · إخبارية",
+     "poster": "",
+     "description": "Sky News Arabia — بث مباشر رسمي مجاني.",
+     "url": "https://live-stream.skynewsarabia.com/c-horizontal-channel/horizontal-stream/index.m3u8",
+     "live": true,
+     "group": "الإمارات"
+    },
+    {
+     "id": "ch-al-ekhbariya",
+     "title": "الإخبارية السعودية",
+     "subtitle": "السعودية · إخبارية",
+     "poster": "",
+     "description": "Al Ekhbariya — بث مباشر رسمي مجاني.",
+     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-al-ekhbaria/297b3ef1cd0633ad9cfba7473a686a06/index.m3u8",
+     "live": true,
+     "group": "السعودية"
+    },
+    {
+     "id": "ch-al-saudiya",
+     "title": "السعودية",
+     "subtitle": "السعودية · عامة",
+     "poster": "",
+     "description": "Al Saudiya — بث مباشر رسمي مجاني.",
+     "url": "https://shd-gcp-live.edgenextcdn.net/live/bitmovin-saudi-tv/2ad66056b51fd8c1b624854623112e43/index.m3u8",
+     "live": true,
+     "group": "السعودية"
+    },
+    {
+     "id": "ch-dw-arabic",
+     "title": "DW عربية",
+     "subtitle": "ألمانيا · إخبارية",
+     "poster": "",
+     "description": "DW Arabic — بث مباشر رسمي مجاني.",
+     "url": "https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8",
+     "live": true,
+     "group": "ألمانيا"
+    },
+    {
+     "id": "ch-dw-english",
+     "title": "DW English",
+     "subtitle": "ألمانيا · إخبارية",
+     "poster": "",
+     "description": "DW English — بث مباشر رسمي مجاني.",
+     "url": "https://dwamdstream103.akamaized.net/hls/live/2015526/dwstream103/index.m3u8",
+     "live": true,
+     "group": "ألمانيا"
+    },
+    {
+     "id": "ch-trt-arabi",
+     "title": "TRT عربي",
+     "subtitle": "تركيا · عامة",
+     "poster": "",
+     "description": "TRT Arabi — بث مباشر رسمي مجاني.",
+     "url": "https://tv-trtarabi.medya.trt.com.tr/master.m3u8",
+     "live": true,
+     "group": "تركيا"
+    },
+    {
+     "id": "ch-trt-world",
+     "title": "TRT World",
+     "subtitle": "تركيا · إخبارية",
+     "poster": "",
+     "description": "TRT World — بث مباشر رسمي مجاني.",
+     "url": "https://tv-trtworld.medya.trt.com.tr/master.m3u8",
+     "live": true,
+     "group": "تركيا"
+    },
+    {
+     "id": "ch-trt-haber",
+     "title": "TRT خبر",
+     "subtitle": "تركيا · إخبارية",
+     "poster": "",
+     "description": "TRT Haber — بث مباشر رسمي مجاني.",
+     "url": "https://tv-trthaber.medya.trt.com.tr/master.m3u8",
+     "live": true,
+     "group": "تركيا"
+    },
+    {
+     "id": "ch-trt-muzik",
+     "title": "TRT موسيقى",
+     "subtitle": "تركيا · موسيقى",
+     "poster": "",
+     "description": "TRT Muzik — بث مباشر رسمي مجاني.",
+     "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8",
+     "live": true,
+     "group": "تركيا"
+    },
+    {
+     "id": "ch-trt-cocuk",
+     "title": "TRT أطفال",
+     "subtitle": "تركيا · أطفال",
+     "poster": "",
+     "description": "TRT Cocuk — بث مباشر رسمي مجاني.",
+     "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8",
+     "live": true,
+     "group": "تركيا"
+    },
+    {
+     "id": "ch-trt-avaz",
+     "title": "TRT أفاز",
+     "subtitle": "تركيا · عامة",
+     "poster": "",
+     "description": "TRT Avaz — بث مباشر رسمي مجاني.",
+     "url": "https://tv-trtavaz.medya.trt.com.tr/master.m3u8",
+     "live": true,
+     "group": "تركيا"
+    },
+    {
+     "id": "ch-arirang-tv",
+     "title": "أريرانغ",
+     "subtitle": "كوريا الجنوبية · عامة",
+     "poster": "",
+     "description": "Arirang TV — بث مباشر رسمي مجاني.",
+     "url": "https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8",
+     "live": true,
+     "group": "كوريا الجنوبية"
+    },
+    {
+     "id": "ch-cna",
+     "title": "CNA سنغافورة",
+     "subtitle": "سنغافورة · إخبارية",
+     "poster": "",
+     "description": "CNA — بث مباشر رسمي مجاني.",
+     "url": "https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8",
+     "live": true,
+     "group": "سنغافورة"
+    },
+    {
+     "id": "ch-bloomberg-tv",
+     "title": "بلومبرغ",
+     "subtitle": "أمريكا · اقتصادية",
+     "poster": "",
+     "description": "Bloomberg TV — بث مباشر رسمي مجاني.",
+     "url": "https://bloomberg.com/media-manifest/streams/us.m3u8",
+     "live": true,
+     "group": "أمريكا"
+    }
+   ]
+  }
+ ]
 }

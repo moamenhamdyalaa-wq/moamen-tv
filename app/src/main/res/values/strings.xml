@@ -15,4 +15,6 @@
     <string name="added">اتضاف في روابطي</string>
     <string name="open_in_browser">افتح في المتصفح</string>
     <string name="my_links_subtitle">من روابطي</string>
+    <string name="update_now">تحديث</string>
+    <string name="update_later">بعدين</string>
 </resources>
