@@ -8,8 +8,9 @@ android {
         applicationId "com.moamen.tv"
         minSdk 24
         targetSdk 34
-        versionCode (System.getenv("BUILD_NUMBER") ?: "7").toInteger()
-        versionName "1." + (System.getenv("BUILD_NUMBER") ?: "7")
+        def buildNumber = (System.getenv("BUILD_NUMBER") ?: "7") as Integer
+        versionCode buildNumber
+        versionName "1." + buildNumber
         buildConfigField "String", "CATALOG_URL", '"https://raw.githubusercontent.com/moamenhamdyalaa-wq/moamen-tv/main/catalog.json"'
     }
 
