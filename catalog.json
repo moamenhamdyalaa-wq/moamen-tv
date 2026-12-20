@@ -1,5 +1,5 @@
 {
- "version": 8,
+ "version": 9,
  "updated": "2026-12-20",
  "sections": [
   {
@@ -283,6 +283,16 @@
      "group": "الإمارات"
     },
     {
+     "id": "ch-abu-dhabi-tv",
+     "title": "Abu Dhabi TV",
+     "subtitle": "الإمارات · إخبارية",
+     "poster": "",
+     "description": "Abu Dhabi TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://admn-jit-cdn-lb.starzplayarabia.com/out/v1/32b561078b094cc8be932cfb8ec4083b/fcd9ace98abe4e6abca68b273f322baa/739d73cabb724af79165d3ff73a5160f/index.m3u8",
+     "live": true,
+     "group": "الإمارات"
+    },
+    {
      "id": "ch-al-ekhbariya",
      "title": "الإخبارية السعودية",
      "subtitle": "السعودية · إخبارية",
@@ -419,6 +429,26 @@
      "poster": "",
      "description": "Shams TV — بث مباشر رسمي من صاحب القناة.",
      "url": "https://stream.shams.tv/hls/stream.m3u8",
+     "live": true,
+     "group": "العراق"
+    },
+    {
+     "id": "ch-gk-channel",
+     "title": "GK Channel",
+     "subtitle": "العراق · إخبارية",
+     "poster": "",
+     "description": "GK Channel — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://live.host247.net/gk/gksat/playlist.m3u8",
+     "live": true,
+     "group": "العراق"
+    },
+    {
+     "id": "ch-rudaw-tv",
+     "title": "Rudaw TV",
+     "subtitle": "العراق · إخبارية",
+     "poster": "",
+     "description": "Rudaw TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://live.rudaw.net/hls/rudaw-tv/master.m3u8",
      "live": true,
      "group": "العراق"
     },
@@ -673,6 +703,26 @@
      "group": "إسبانيا"
     },
     {
+     "id": "ch-mega-news",
+     "title": "Mega News",
+     "subtitle": "اليونان · إخبارية",
+     "poster": "",
+     "description": "Mega News — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8",
+     "live": true,
+     "group": "اليونان"
+    },
+    {
+     "id": "ch-naftemporiki-tv",
+     "title": "Naftemporiki TV",
+     "subtitle": "اليونان · إخبارية",
+     "poster": "",
+     "description": "Naftemporiki TV — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8",
+     "live": true,
+     "group": "اليونان"
+    },
+    {
      "id": "ch-lombardia-tv",
      "title": "Lombardia TV",
      "subtitle": "إيطاليا · عامة",
@@ -911,6 +961,16 @@
      "url": "https://cdn-hls.mediatech.vn/hls/raventiger-1578/dongnai/tv1live/source.m3u8",
      "live": true,
      "group": "فيتنام"
+    },
+    {
+     "id": "ch-cgtn-arabic",
+     "title": "CGTN Arabic",
+     "subtitle": "الصين · إخبارية",
+     "poster": "",
+     "description": "CGTN Arabic — بث مباشر رسمي من صاحب القناة.",
+     "url": "https://38vodres.cgtn.com/cgtn/wuxi/video/tmp/changesystem/cms/receive/2026/12/18/939e1962c4f6459791cc61eff63e40e7/1797586010407.m3u8",
+     "live": true,
+     "group": "الصين"
     },
     {
      "id": "ch-arirang-tv",
