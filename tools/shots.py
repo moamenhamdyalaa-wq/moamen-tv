@@ -59,9 +59,16 @@ tap(find(dump(), contains="قصصي"), wait=14)
 shot("04-stories.png")
 
 xml = dump()
-xy = find(xml, contains="الوباء") or find(xml, contains="سافاري") or (250, 560)
+xy = find(xml, contains="الوباء") or find(xml, contains="سافاري")
+if xy is None:
+    # stories feed may have failed; reload the tab once
+    tap(find(dump(), contains="قصصي"), wait=10)
+    xy = find(dump(), contains="الوباء") or find(dump(), contains="سافاري")
 print("story tap", xy, flush=True)
-tap(xy, wait=18)
+if xy is None:
+    print("NO STORY CARD - skipping player shot", flush=True)
+else:
+    tap(xy, wait=18)
 shot("05-story-player.png")
 time.sleep(14)
 shot("06-story-playing.png")

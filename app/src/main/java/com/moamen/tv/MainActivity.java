@@ -239,7 +239,7 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
         }
         loading.setVisibility(View.VISIBLE);
         new Thread(() -> {
-            Stories.load();
+            Stories.load(this);
             runOnUiThread(() -> {
                 loading.setVisibility(View.GONE);
                 renderStories();
@@ -249,6 +249,15 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
 
     private void renderStories() {
         visible.clear();
+        if (Stories.stories.isEmpty()) {
+            Catalog.Item empty = new Catalog.Item();
+            empty.id = "";
+            empty.title = getString(R.string.stories_failed);
+            empty.subtitle = getString(R.string.stories_retry_note);
+            visible.add(empty);
+            adapter.notifyDataSetChanged();
+            return;
+        }
         for (Stories.Story story : Stories.stories) {
             Catalog.Item item = new Catalog.Item();
             item.id = story.videoId;
@@ -424,6 +433,11 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
             return;
         }
         if (showingStories) {
+            if (item.id == null || item.id.isEmpty()) {
+                Stories.stories.clear();
+                loadStories();
+                return;
+            }
             Intent youtube = new Intent(this, YouTubeActivity.class);
             youtube.putExtra("video_id", item.id);
             youtube.putExtra("title", item.title);
