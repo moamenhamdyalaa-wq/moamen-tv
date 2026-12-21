@@ -75,6 +75,8 @@ else:
 shot("05-story-player.png")
 time.sleep(17)
 shot("06-story-playing.png")
+tap(find(dump(), contains="افتح في يوتيوب"), wait=12)
+shot("07-external-open.png")
 sh("adb shell dumpsys media.player | head -40")
 log = sh("adb logcat -d -v brief | grep -iE 'chromium|WebView|youtube|MediaCodec|moamen' | tail -120")
 print("=== LOGCAT ===", flush=True)
