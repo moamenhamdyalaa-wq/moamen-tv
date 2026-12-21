@@ -12,6 +12,7 @@ import java.io.InputStreamReader;
 import java.net.HttpURLConnection;
 import java.net.URL;
 import java.nio.charset.StandardCharsets;
+import java.io.InputStream;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.regex.Matcher;
@@ -53,6 +54,9 @@ public class Stories {
         } else {
             loadCache(context);
         }
+        if (stories.isEmpty()) {
+            loadBundled(context);
+        }
         Log.i(TAG, "stories ready: " + stories.size());
     }
 
@@ -79,6 +83,29 @@ public class Stories {
         } catch (Exception e) {
             Log.w(TAG, "feed failed: " + e.getMessage());
             return null;
+        }
+    }
+
+    private static void loadBundled(Context context) {
+        try {
+            InputStream in = context.getAssets().open("stories.json");
+            byte[] buffer = new byte[in.available()];
+            int read = in.read(buffer);
+            in.close();
+            JSONArray array = new JSONArray(new String(buffer, 0, Math.max(read, 0), StandardCharsets.UTF_8));
+            for (int i = 0; i < array.length(); i++) {
+                JSONObject row = array.getJSONObject(i);
+                Story story = new Story();
+                story.videoId = row.optString("id");
+                story.title = row.optString("title");
+                story.thumbnail = row.optString("thumb");
+                if (!story.videoId.isEmpty()) {
+                    stories.add(story);
+                }
+            }
+            Log.i(TAG, "stories from bundle: " + stories.size());
+        } catch (Exception e) {
+            Log.w(TAG, "bundle load failed: " + e.getMessage());
         }
     }
 
