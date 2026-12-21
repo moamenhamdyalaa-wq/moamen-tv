@@ -71,9 +71,9 @@ if xy is None:
     sh("adb shell am start -n com.moamen.tv/.YouTubeActivity --es video_id rVfqKYAdS0E --es title safari")
     time.sleep(18)
 else:
-    tap(xy, wait=18)
+    tap(xy, wait=5)
 shot("05-story-player.png")
-time.sleep(14)
+time.sleep(17)
 shot("06-story-playing.png")
 sh("adb shell dumpsys media.player | head -40")
 log = sh("adb logcat -d -v brief | grep -iE 'chromium|WebView|youtube|MediaCodec|moamen' | tail -120")
