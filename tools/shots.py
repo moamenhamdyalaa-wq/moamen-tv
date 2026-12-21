@@ -66,7 +66,10 @@ if xy is None:
     xy = find(dump(), contains="الوباء") or find(dump(), contains="سافاري")
 print("story tap", xy, flush=True)
 if xy is None:
-    print("NO STORY CARD - skipping player shot", flush=True)
+    print("NO STORY CARD - launching YouTubeActivity directly", flush=True)
+    sh("adb shell am force-stop com.moamen.tv")
+    sh("adb shell am start -n com.moamen.tv/.YouTubeActivity --es video_id rVfqKYAdS0E --es title safari")
+    time.sleep(18)
 else:
     tap(xy, wait=18)
 shot("05-story-player.png")
