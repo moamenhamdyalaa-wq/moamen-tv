@@ -3,6 +3,11 @@ name: Build APK
 on:
   push:
     branches: [ main ]
+    paths-ignore:
+      - 'catalog.json'
+      - 'app/src/main/assets/catalog.json'
+      - 'tools/**'
+      - '**.md'
   workflow_dispatch:
 
 permissions:

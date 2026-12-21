@@ -1,6 +1,6 @@
 {
- "version": 12,
- "updated": "2026-12-20",
+ "version": 13,
+ "updated": "2026-12-21",
  "sections": [
   {
    "id": "classics",
@@ -479,16 +479,6 @@
      "poster": "",
      "description": "Marjaeyat TV English — بث مباشر رسمي من صاحب القناة.",
      "url": "https://livefa.marjaeyattv.com/mtv_en/playlist.m3u8",
-     "live": true,
-     "group": "العراق"
-    },
-    {
-     "id": "ch-samarra-tv",
-     "title": "Samarra TV",
-     "subtitle": "العراق · عامة",
-     "poster": "",
-     "description": "Samarra TV — بث مباشر رسمي من صاحب القناة.",
-     "url": "https://live.samarra.tv/samarra/ngrp:live_abr/playlist.m3u8",
      "live": true,
      "group": "العراق"
     },
@@ -1079,16 +1069,6 @@
      "poster": "",
      "description": "HTSpor TV — بث مباشر رسمي مجاني.",
      "url": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web",
-     "live": true,
-     "group": "رياضة"
-    },
-    {
-     "id": "ch-inter-tv",
-     "title": "Inter TV",
-     "subtitle": "إيطاليا · رياضة",
-     "poster": "",
-     "description": "Inter TV — بث مباشر رسمي مجاني.",
-     "url": "https://intermilan.vod.streamamg.com/ism-manifests-production/8e117f1e-d625-11ee-8fb8-06c9edc0b1f9/205eabe5-a326-40af-87f6-32df3fd7dace.ism/master.m3u8?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJleHAiOjE3OTc3NTY3NzQsImN1c3RvbWVySWQiOiIxYWEzMGI2NS1lNzVjLTQyYzYtYTY3Ni1hOWQ5ZTE3YWExNzkiLCJpYXQiOjE3OTc3NTY3MTR9.xCvnMw8QWrCrqPIK-2tB1r9E0Snm8udADUhwrP-hDy8",
      "live": true,
      "group": "رياضة"
     },
