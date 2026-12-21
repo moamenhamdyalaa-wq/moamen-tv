@@ -423,15 +423,15 @@ public class MainActivity extends AppCompatActivity implements ItemAdapter.Liste
             startActivity(intent);
             return;
         }
-        String url = item.url;
-        if (url == null || url.isEmpty()) {
-            return;
-        }
         if (showingStories) {
             Intent youtube = new Intent(this, YouTubeActivity.class);
             youtube.putExtra("video_id", item.id);
             youtube.putExtra("title", item.title);
             startActivity(youtube);
+            return;
+        }
+        String url = item.url;
+        if (url == null || url.isEmpty()) {
             return;
         }
         boolean openInBrowser = item.web || (showingMyLinks && !MyLinks.isMedia(url));
