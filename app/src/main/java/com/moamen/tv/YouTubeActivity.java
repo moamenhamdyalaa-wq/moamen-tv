@@ -1,11 +1,14 @@
 package com.moamen.tv;
 
 import android.annotation.SuppressLint;
+import android.content.Intent;
+import android.net.Uri;
 import android.os.Bundle;
 import android.view.View;
 import android.view.WindowManager;
 import android.webkit.WebChromeClient;
 import android.webkit.WebSettings;
+import android.util.Log;
 import android.webkit.WebView;
 import android.webkit.WebViewClient;
 import android.widget.ProgressBar;
@@ -47,6 +50,20 @@ public class YouTubeActivity extends AppCompatActivity {
             }
         });
         web.setWebChromeClient(new WebChromeClient());
+
+        findViewById(R.id.youtube_open_external).setOnClickListener(v -> {
+            if (videoId == null || videoId.isEmpty()) {
+                return;
+            }
+            Uri page = Uri.parse("https://www.youtube.com/watch?v=" + videoId);
+            Intent intent = new Intent(Intent.ACTION_VIEW, page);
+            intent.addFlags(Intent.FLAG_ACTIVITY_NEW_TASK);
+            try {
+                startActivity(intent);
+            } catch (Exception e) {
+                Log.w("YouTubeActivity", "no app to open link: " + e.getMessage());
+            }
+        });
 
         String url = "https://www.youtube.com/embed/" + (videoId == null ? "" : videoId)
                 + "?autoplay=1&playsinline=1&rel=0&list=" + Stories.PLAYLIST_ID;

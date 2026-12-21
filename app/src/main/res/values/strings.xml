@@ -27,6 +27,7 @@
     <string name="clear_subscription">مسح الاشتراك</string>
     <string name="subscription_note">الاشتراك بيتحفظ على جهازك بس ومش بيتبعت لأي مكان.</string>
     <string name="tab_stories">قصصي</string>
+    <string name="open_in_youtube">افتح في يوتيوب</string>
     <string name="stories_failed">تعذر تحميل القصص</string>
     <string name="stories_retry_note">دوس هنا لإعادة المحاولة</string>
     <string name="stories_audio_note">تشغيل صوتي — يشتغل جوه التطبيق بمشغل يوتيوب الرسمي</string>
