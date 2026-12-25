@@ -1,6 +1,6 @@
 {
- "version": 14,
- "updated": "2026-12-23",
+ "version": 15,
+ "updated": "2026-12-25",
  "sections": [
   {
    "id": "classics",
@@ -911,16 +911,6 @@
      "url": "https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8",
      "live": true,
      "group": "الأرجنتين"
-    },
-    {
-     "id": "ch-tve-rs",
-     "title": "TVE RS",
-     "subtitle": "البرازيل · ثقافة",
-     "poster": "",
-     "description": "TVE RS — بث مباشر رسمي من صاحب القناة.",
-     "url": "https://streaming.procergs.com.br:8443/tve/smil:tve-s.smil/playlist.m3u8",
-     "live": true,
-     "group": "البرازيل"
     },
     {
      "id": "ch-el-centro-tv",
