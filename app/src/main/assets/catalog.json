@@ -1,6 +1,6 @@
 {
- "version": 15,
- "updated": "2026-12-25",
+ "version": 16,
+ "updated": "2026-12-27",
  "sections": [
   {
    "id": "classics",
@@ -789,16 +789,6 @@
      "poster": "",
      "description": "Lombardia TV — بث مباشر رسمي من صاحب القناة.",
      "url": "https://5db313b643fd8.streamlock.net:443/lmbiatv/lmbiatv/playlist.m3u8",
-     "live": true,
-     "group": "إيطاليا"
-    },
-    {
-     "id": "ch-telearte",
-     "title": "Telearte",
-     "subtitle": "إيطاليا · ثقافة",
-     "poster": "",
-     "description": "Telearte — بث مباشر رسمي من صاحب القناة.",
-     "url": "https://59d7d6f47d7fc.streamlock.net/telearte/telearte/playlist.m3u8",
      "live": true,
      "group": "إيطاليا"
     },
