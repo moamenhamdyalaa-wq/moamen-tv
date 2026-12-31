@@ -1,6 +1,6 @@
 {
- "version": 16,
- "updated": "2026-12-27",
+ "version": 17,
+ "updated": "2026-12-31",
  "sections": [
   {
    "id": "classics",
@@ -219,16 +219,6 @@
      "poster": "",
      "description": "Astrahan.Ru Sport — بث مباشر رسمي مجاني.",
      "url": "https://streaming.astrakhan.ru/astrakhanrusporthd/playlist.m3u8",
-     "live": true,
-     "group": "رياضة"
-    },
-    {
-     "id": "ch-dt-play",
-     "title": "DT Play",
-     "subtitle": "بوليفيا · رياضة",
-     "poster": "",
-     "description": "DT Play — بث مباشر رسمي مجاني.",
-     "url": "https://stmv1.deportetotal.com.bo/demo/demo/playlist.m3u8",
      "live": true,
      "group": "رياضة"
     },
@@ -529,16 +519,6 @@
      "poster": "",
      "description": "Noursat — بث مباشر رسمي من صاحب القناة.",
      "url": "https://svs.itworkscdn.net/nour4satlive/livestream/playlist.m3u8",
-     "live": true,
-     "group": "لبنان"
-    },
-    {
-     "id": "ch-noursat-english",
-     "title": "Noursat English",
-     "subtitle": "لبنان · دينية",
-     "poster": "",
-     "description": "Noursat English — بث مباشر رسمي من صاحب القناة.",
-     "url": "https://svs.itworkscdn.net/noursatenglive/noursateng.smil/playlist.m3u8",
      "live": true,
      "group": "لبنان"
     },
