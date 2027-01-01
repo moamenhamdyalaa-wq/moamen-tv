@@ -1,6 +1,6 @@
 {
- "version": 17,
- "updated": "2026-12-31",
+ "version": 18,
+ "updated": "2027-01-01",
  "sections": [
   {
    "id": "classics",
@@ -229,16 +229,6 @@
      "poster": "",
      "description": "MNB Sport — بث مباشر رسمي مجاني.",
      "url": "https://live.mnb.mn/hls/mnb_sport.stream.m3u8",
-     "live": true,
-     "group": "رياضة"
-    },
-    {
-     "id": "ch-tjk-tv",
-     "title": "TJK TV",
-     "subtitle": "تركيا · رياضة",
-     "poster": "",
-     "description": "TJK TV — بث مباشر رسمي مجاني.",
-     "url": "https://tjktv-live.tjk.org/tjktv.m3u8",
      "live": true,
      "group": "رياضة"
     },
